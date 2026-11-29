@@ -1,9 +1,9 @@
 {
-  "run_day": "2026-11-28",
-  "report_path": "reports/2026-11-28.md",
-  "csv_path": "reports/2026-11-28.csv",
-  "new_candidate_count": 347,
-  "fetched_count": 1024,
+  "run_day": "2026-11-29",
+  "report_path": "reports/2026-11-29.md",
+  "csv_path": "reports/2026-11-29.csv",
+  "new_candidate_count": 543,
+  "fetched_count": 1277,
   "lookback_hours": 40,
   "source_query_counts": {
     "Semantic Scholar": 12,
@@ -12,12 +12,12 @@
   },
   "source_record_counts": {
     "Semantic Scholar": 2,
-    "Crossref": 1022,
+    "Crossref": 1275,
     "arXiv": 0
   },
   "source_errors": {},
   "health_degraded": false,
-  "kept_count": 19,
+  "kept_count": 17,
   "create_github_issue": true,
   "issue_body_path": "reports/issue_body.md"
 }
