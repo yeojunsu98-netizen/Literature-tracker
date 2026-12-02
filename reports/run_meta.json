@@ -1,25 +1,26 @@
 {
-  "run_day": "2026-12-01",
-  "report_path": "reports/2026-12-01.md",
-  "csv_path": "reports/2026-12-01.csv",
-  "new_candidate_count": 794,
-  "fetched_count": 1176,
+  "run_day": "2026-12-02",
+  "report_path": "reports/2026-12-02.md",
+  "csv_path": "reports/2026-12-02.csv",
+  "new_candidate_count": 79,
+  "fetched_count": 197,
   "lookback_hours": 40,
   "source_query_counts": {
-    "Semantic Scholar": 0,
+    "Semantic Scholar": 3,
     "Crossref": 12,
-    "arXiv": 12
+    "arXiv": 0
   },
   "source_record_counts": {
-    "Semantic Scholar": 0,
-    "Crossref": 1176,
+    "Semantic Scholar": 3,
+    "Crossref": 194,
     "arXiv": 0
   },
   "source_errors": {
-    "Semantic Scholar": "Semantic Scholar query 'thermally activated delayed fluorescence' failed: Request failed after retries: https://api.semanticscholar.org/graph/v1/paper/search/bulk: HTTP 429 rate limit from https://api.semanticscholar.org/graph/v1/paper/search/bulk?query=thermally+activated+delayed+fluorescence&fields=title%2Cabstract%2Cyear%2Cvenue%2Cauthors%2Curl%2CpublicationDate%2CexternalIds&sort=publicationDate%3Adesc"
+    "arXiv": "arXiv query 'thermally activated delayed fluorescence' failed: 403 Client Error: Forbidden for url: https://export.arxiv.org/api/query?search_query=all%3A%22thermally+activated+delayed+fluorescence%22&start=0&max_results=100&sortBy=submittedDate&sortOrder=descending",
+    "Semantic Scholar": "Semantic Scholar query 'blue TADF OLED' failed: Request failed after retries: https://api.semanticscholar.org/graph/v1/paper/search/bulk: HTTP 429 rate limit from https://api.semanticscholar.org/graph/v1/paper/search/bulk?query=blue+TADF+OLED&fields=title%2Cabstract%2Cyear%2Cvenue%2Cauthors%2Curl%2CpublicationDate%2CexternalIds&sort=publicationDate%3Adesc"
   },
   "health_degraded": true,
-  "kept_count": 22,
+  "kept_count": 9,
   "create_github_issue": true,
   "issue_body_path": "reports/issue_body.md"
 }
