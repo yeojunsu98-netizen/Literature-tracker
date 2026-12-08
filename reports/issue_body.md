@@ -1,164 +1,192 @@
-# OLED / TADF Daily Literature Tracker — 2026-12-06
+# OLED / TADF Daily Literature Tracker — 2026-12-08
 
-- **New candidate records across sources:** 223
-- **Papers passing keyword filter:** 12
+- **New candidate records across sources:** 365
+- **Papers passing keyword filter:** 13
 - **Sources:** Semantic Scholar, Crossref, arXiv
 - **Cost:** $0 (no paid API / no LLM)
 
 ## New papers
 
-### 1. [Injectable Doubly Crosslinked Microgel Gels that are Stretchable](https://doi.org/10.1021/acs.biomac.6c02090)
+### 1. [Variations of Triple Donors of Cyanopyridine Derivatives Facilitating Electroluminescence With External Quantum Efficiency of OLED Over 30%](https://doi.org/10.1002/adom.72082)
 
-**Authors:** Chengliang Song, Yufeng Liang, Xiaojing Gu, Lee A. Fielding, Stephen M. Richardson, Brian R. Saunders  
-**Venue/category:** Biomacromolecules  
-**Date:** 2026-12-06  
-**DOI:** `10.1021/acs.biomac.6c02090`  
+**Authors:** Oleksandr Bezvikonnyi, Akaki Kalatozishvili, Dalius Gudeika, Jurate Simokaitiene, Dmytro Volyniuk, Amjad Ali, Hans Ågren, Hlafira Krasnozhon, Irena Kulszewicz‐Bajer, Glib Baryshnikov, Juozas V. Grazulevicius, Aivars Vembris  
+**Venue/category:** Advanced Optical Materials  
+**Date:** 2026-12-07  
+**DOI:** `10.1002/adom.72082`  
 **Source(s):** Crossref  
-**Keyword score:** 14  
-**Matched:** stretchable, crosslink  
+**Keyword score:** 18  
+**Matched:** thermally activated delayed fluorescence, tadf, oled, organic light emitting diode  
 
 **Abstract**
 
-Abstract Microgels (MGs) are pH-responsive polymer colloids that can be covalently interlinked to form doubly crosslinked MG gels (DX MGs). Previous injectable DX MGs showed potential for restoring the mechanical properties of degenerated intervertebral discs but lacked stretchability. Here, we report the first injectable, stretchable DX MGs. MGs comprising methyl methacrylate (MMA), 2-carboxyethyl acrylate (CEA), and ethylene glycol dimethacrylate (EGDMA) were functionalized with glycidyl methacrylate (GMA), introducing pendant vinyl groups on extended linkers. Increasing pH induced MG swelling and physical gel formation, followed by covalent interlinking via free-radical polymerization. Varying GMA functionalization and MG concentration tuned the tensile modulus (3.7−37.8 kPa), tensile strain-at-break (74−265%), and compressive modulus (10.6−120 kPa). Injection and rheology measurements demonstrated injectability, while preliminary cell viability and MTT assays supported cytocompatibility. This stretchability represents a key step toward developing injectable DX MGs for cartilage repair.
+ABSTRACT The structure–property relationship of cyanopyridine derivatives containing phenoxazine, dimethylacridine, tert ‐butylphenothiazine and tert ‐butylcarbazole electron‐donating units is discussed. The designed structures show hole mobilities up to 4.9·10 −4 cm 2 V −1 s −1 at the electric field of 7.6·10 5 V cm −1 and low ionization energies of up to 5.37 eV. The emitters exhibit high thermal stability, making them suitable for utilization in optoelectronics. It is shown that the thermally activated delayed fluorescence (TADF) in solutions is quenched not only by molecular oxygen but also by nitroaromatic explosive material. Attachment of the strongest in the series donor of tert ‐butylphenothiazine result in the redshifted emission peak and enhanced intramolecular charge transfer. Due to negligible singlet‐triplet energy splitting and the horizontal orientation of transition dipole moments Θ ║ of 78% when doped in a host matrix, the corresponding organic light emitting diode (OLED) reaches the external quantum efficiency (EQE) of 30.6%. White OLEDs developed utilizing the studied compounds as emissive species show color rendering index of up to 95%.
 
 ---
 
-### 2. [Modulating mechanical structure and electrochemical interface for stretchable and fully biodegradable AZ31//MoO x primary battery](https://doi.org/10.1002/flm2.70187)
+### 2. [Photopatternable hydrogel for next-generation biomedical and tissue engineering applications](https://doi.org/10.1063/5.0356638)
 
-**Authors:** Qiaobo Wang, Junzhe Tang, Guodong Zhao, Mingjiao Shao, Huasheng Bi, Jinkun Hu, Han Jiang, Junan Chen, Qing Su, Hongwei Sheng, Wei Lan  
-**Venue/category:** FlexMat  
-**Date:** 2026-12-06  
-**DOI:** `10.1002/flm2.70187`  
+**Authors:** Kavitha Govarthanan, Lakshmi Krishnan, Akanksha Jha, Abinaya Rajendran, Moeto Nagai, Suresh Rao, Tuhin Subhra Santra  
+**Venue/category:** Biomicrofluidics  
+**Date:** 2026-12-07  
+**DOI:** `10.1063/5.0356638`  
 **Source(s):** Crossref  
-**Keyword score:** 12  
-**Matched:** stretchable, crosslink  
+**Keyword score:** 15  
+**Matched:** photopattern, photo-pattern  
 
 **Abstract**
 
-Abstract Transient wearable and implantable electronic devices demand eco‐friendly, mechanically adaptable power supplies to eliminate secondary surgery removal and electronic waste pollution. Current biodegradable power devices suffer from material and interfacial limitations: electrodes usually require trade‐offs between catalytic activity and corrosion stability, while rigid electrode‐electrolyte interfaces fail to coordinate mechanical stretchability and stable ion transport. Herein, we construct a fully biodegradable and stretchable AZ31//MoO x primary battery for transient electronic applications. All constituent materials are screened based on biological safety and aqueous dissolution‐corrosion degradation. Laser‐patterned kirigami electrodes enable robust tensile and torsional compliance, paired with a mechanically stable dual‐crosslinked PVA/SA hydrogel electrolyte film. Anodized MoO x cathode accelerates the oxygen reduction reaction, achieving a high open‐circuit voltage of 1.45 V and favorable areal energy/power densities. Density functional theory (DFT) calculations confirm that MoO x optimizes the adsorption of ORR intermediates to lower the reaction energy barrier and inhibits adverse HER, thereby boosting battery discharge performance. The assembled single battery stably operates an electronic watch under stretching, twisting, and folding. Series‐parallel integrated modules can continuously power red LEDs and portable temperature‐humidity meters. Moreover, the whole device gradually decomposes completely in natural soil within 4 months without toxic residues. This strategy provides a viable pathway for developing green deformable power sources toward transient wearable and biomedical implantable electronics.
+Photosensitive hydrogels have emerged as multifunctional smart biomaterials for biofabrication, enabling spatiotemporal control over cellular organization, matrix remodeling, microchannel formation, and micro-construct formation. This Perspective traces the gradual development of photosensitive hydrogels from early UV-responsive systems to contemporary bio-orthogonal platforms activated by visible and near-infrared light, supporting highly viable cell encapsulation and programmable 3D cellular micro-patterning. We further emphasize advanced photopatterning strategies, including photodimerization, photodegradation, photoinhibition, and two-photon polymerization, and their amalgamation into microfluidic devices to generate perfusable, microstructured tissue models of clinical importance. Recent innovations have embarked on advanced photosensitive hydrogels, using AI-guided empowered optimization, wavelength-orthogonal sequential patterning, volumetric printing, and methods for fabricating vascularized constructs, refining the precision, reproducibility, and translational potential. Applications span tissue engineering, organ-on-chip platforms, regenerative medicine, and disease modeling, with particular emphasis on GelMA-based systems and multifunctional materials for cellular patterning and intracellular delivery. Despite notable advances in hydrogel patterning, challenges persist in harmonizing manufacturing fidelity with cell viability, recapitulating native tissue complexity, achieving robust vascularization, and scaling production uniformly. In a nutshell, photo-patternable hydrogel technologies are transitioned from static scaffolds to dynamic and integrated platforms that build, vascularize, and monitor tissues to create next-generation functional biomedical constructs.
 
 ---
 
-### 3. [Triphenylamine-crosslinked bipolar conjugated polymer cathode enables reversible dual-ion storage in aqueous zinc-ion batteries](https://doi.org/10.1016/j.jcis.2026.142112)
+### 3. [Water-triggered self-healing polyurethane elastomers for stretchable electronic devices](https://doi.org/10.1016/j.colsurfa.2026.142526)
 
-**Authors:** Rui Fang, Putian Hei, Shengwen Tan, Ziyu Yang, Chenxi Zheng, Minghao Zhou, Guowang Diao, Caixing Wang, Yanrong Wang  
-**Venue/category:** Journal of Colloid and Interface Science  
-**Date:** 2027-04-01  
-**DOI:** `10.1016/j.jcis.2026.142112`  
-**Source(s):** Crossref  
-**Keyword score:** 7  
-**Matched:** crosslink  
-
----
-
-### 4. [Silane-crosslinked g-C3N5 films supported on stainless steel mesh for efficient photocatalytic tetracycline degradation: Band structure reconstruction and radical-hole synergistic mechanism](https://doi.org/10.1016/j.mseb.2026.120060)
-
-**Authors:** Xinyu Xiao, Liang Hao, Sujun Guan, Yun Lu, Te Hu  
-**Venue/category:** Materials Science and Engineering: B  
+**Authors:** Yue Lu, Peilong Zhou, Jincheng Wang, Xin Huang, Hongyan Cao  
+**Venue/category:** Colloids and Surfaces A: Physicochemical and Engineering Aspects  
 **Date:** 2027-03-01  
-**DOI:** `10.1016/j.mseb.2026.120060`  
+**DOI:** `10.1016/j.colsurfa.2026.142526`  
 **Source(s):** Crossref  
 **Keyword score:** 7  
-**Matched:** crosslink  
+**Matched:** stretchable  
 
 ---
 
-### 5. [Photo- and ionically crosslinked thiolated hyaluronic acid/alginate microspheres for mucoadhesive, dual-responsive co-delivery of probiotics and metabolites](https://doi.org/10.1016/j.ijbiomac.2026.155461)
+### 4. [Single-layer organic light-emitting diodes: from molecular design to device performance](https://doi.org/10.1039/d6qm00985a)
 
-**Authors:** Shuxin Wang, Jiazheng Sun, Xinyu Zhu, Chen Song, Xueji Yin, Yuhan Zhang, Aijun Ma, Boya Liu, Minghang Zhao, Ryan Chak Sang Yip, Jing Gan, Hao Chen  
-**Venue/category:** International Journal of Biological Macromolecules  
+**Authors:** Cyril Poriel  
+**Venue/category:** Materials Chemistry Frontiers  
 **Date:** 2027-01-01  
-**DOI:** `10.1016/j.ijbiomac.2026.155461`  
+**DOI:** `10.1039/d6qm00985a`  
 **Source(s):** Crossref  
 **Keyword score:** 7  
-**Matched:** crosslink  
+**Matched:** oled, organic light-emitting diode  
+
+**Abstract**
+
+Thanks to a structure-properties-device performance relationship approach, we discuss the evolution of single-layer OLEDs, which are the new generation of simplified devices.
 
 ---
 
-### 6. [P/N/S-containing hypercrosslinked polymer for enhanced flame retardancy and physical properties of epoxy resin](https://doi.org/10.1016/j.polymer.2026.131049)
+### 5. [Rubber adhesive with dynamic metal-ligand crosslinks for robust bonding and facile on-demand debonding](https://doi.org/10.1016/j.polymer.2026.131217)
 
-**Authors:** Shengcong Lu, Hao Zhou, Yun Zhu, Guiyou Wang  
+**Authors:** Zhengyuan Liu, Shintaro Nakagawa, Kanyou Shin, Fumito Yatsuyanagi, Naoko Yoshie  
 **Venue/category:** Polymer  
 **Date:** 2027-01-01  
-**DOI:** `10.1016/j.polymer.2026.131049`  
+**DOI:** `10.1016/j.polymer.2026.131217`  
 **Source(s):** Crossref  
 **Keyword score:** 7  
 **Matched:** crosslink  
 
 ---
 
-### 7. [Mechanically robust UV-curable nanoimprint resists enabled by stable crosslinked polymer networks for high-fidelity nanopattern replication](https://doi.org/10.1016/j.polymer.2026.131113)
+### 6. [Rigid-flexible interlocked network in AGE-crosslinked PHMS/EC membranes for synergistically enhanced CO2 separation performance](https://doi.org/10.1016/j.jiec.2026.08.028)
 
-**Authors:** Jiawei Jiang, Minghao Wang, Boting Wang, Hongyu Che, Jingning Cao, Zhongyang Feng, Yuxiao Zhang, Kai Jiang, Liang Wang, Si Wu  
-**Venue/category:** Polymer  
+**Authors:** Minggang Guo, Shixin Ma, Xiaohang Yang, Yan Dai, Panpan Mi, Qinzheng He, Huaiyu Sun, Huahao Wang, Hai Liang, Gaohong He  
+**Venue/category:** Journal of Industrial and Engineering Chemistry  
 **Date:** 2027-01-01  
-**DOI:** `10.1016/j.polymer.2026.131113`  
+**DOI:** `10.1016/j.jiec.2026.08.028`  
 **Source(s):** Crossref  
 **Keyword score:** 7  
 **Matched:** crosslink  
 
 ---
 
-### 8. [Beyond retrogradation: Green cross-linking meets semi-interpenetrating structure for robust, frost-resistant starch hydrogels in flexible supercapacitors](https://doi.org/10.1016/j.ijbiomac.2026.155502)
+### 7. [PEGDA-crosslinked multicomponent peptide hydrogels: functional supports for PNA immobilization](https://doi.org/10.1039/d6ma01191h)
 
-**Authors:** Xinyue Liu, Dong Li, Li-jun Wang  
-**Venue/category:** International Journal of Biological Macromolecules  
+**Authors:** Sabrina Giordano, Alessandra Cenni, Claudia Pagano, Maria Grazia Nolli, Andrea Patrizia Falanga, Gennaro Piccialli, Monica Franzese, Enrico Gallo, Carlo Diaferia, Antonella Accardo, Giorgia Oliviero, Nicola Borbone  
+**Venue/category:** Materials Advances  
 **Date:** 2027-01-01  
-**DOI:** `10.1016/j.ijbiomac.2026.155502`  
-**Source(s):** Crossref  
-**Keyword score:** 7  
-**Matched:** cross-link  
-
----
-
-### 9. [Physicochemical Properties of Gels Based on Radiolyzed Lightly Crosslinked Polyacrylic Acid with Allantoin Additives](https://doi.org/10.1134/s0018143926700542)
-
-**Authors:** A. R. Gataullin, S. A. Bogdanova, S. S. Fedulin, S. V. Demidov, U. Yu. Allayarova, D. V. Mishchenko, S. R. Allayarov  
-**Venue/category:** High Energy Chemistry  
-**Date:** 2026-12-06  
-**DOI:** `10.1134/s0018143926700542`  
-**Source(s):** Crossref  
-**Keyword score:** 7  
-**Matched:** crosslink  
-
----
-
-### 10. [Ion-imprinted genipin-crosslinked BC/CS/GO hybrid membrane for selective high-capacity Pb(II) removal](https://doi.org/10.1007/s42452-026-10014-3)
-
-**Authors:** Mohammad Reza Rezaei Kahkha, Ali Faghihi-Zarandi, Ziba Sori Nezami  
-**Venue/category:** Discover Applied Sciences  
-**Date:** 2026-12-06  
-**DOI:** `10.1007/s42452-026-10014-3`  
-**Source(s):** Crossref  
-**Keyword score:** 7  
-**Matched:** crosslink  
-
----
-
-### 11. [High‐Performance Dynamic Crosslinked Polythiourethanes Combining Tailorable Mechanical Properties and “Physical‐Chemical” Dual Recyclability †](https://doi.org/10.1002/cjoc.70884)
-
-**Authors:** Yingying Liu, Yufei Kan, Jie Cao, Yaqi Xu, Kunlun Yuan, Qin Yan, Yong Shen  
-**Venue/category:** Chinese Journal of Chemistry  
-**Date:** 2026-12-06  
-**DOI:** `10.1002/cjoc.70884`  
+**DOI:** `10.1039/d6ma01191h`  
 **Source(s):** Crossref  
 **Keyword score:** 7  
 **Matched:** crosslink  
 
 **Abstract**
 
-Comprehensive Summary Integrating physical reprocessability and chemical recyclability into a single crosslinked polymer network remains a challenging yet attractive goal for sustainable materials. Herein, we present the ring‐opening polymerization of δ‐thiovalerolactone (δTVL) to produce polythioester precursors, which undergo step‐growth polyaddition to afford a series of high‐performance polythiourethanes (PTUs) featuring physical and chemical dual recyclability. These polyurethane‐analogous materials exhibit tunable mechanical properties, ranging from high‐strength thermoplastics to tough elastomers, by adjusting the molar mass of the polythioester dithiol, the hard segment content and crosslinking density. Owing to the dynamic thiourethane linkages, the crosslinked PTUs can be physically reprocessed multiple times without noticeable performance loss. Chemical recycling of these PTUs was achieved by bulk depolymerization at 160 °C under vacuum (~200 Pa) catalyzed by dibutyltin dilaurate (DBTDL), recovering high‐purity monomer δTVL in up to 90% yield. Notably, these PTUs enable highly selective recovery of δTVL from mixed commodity plastic waste streams without time‐consuming and costly sorting.
+Tailoring PEGDA-crosslinked peptide hydrogels for PNA-based biosensing.
 
 ---
 
-### 12. [Crosslinked PVA–nanocellulose anion exchange membranes for direct methanol–hydrogen peroxide fuel cells](https://doi.org/10.1007/s10570-026-07337-0)
+### 8. [Homogeneous and dynamically crosslinked non-isocyanate polyurethane elastomers with persistent room-temperature phosphorescence](https://doi.org/10.1016/j.cej.2026.184873)
 
-**Authors:** Chumphol Yunphuttha, Rayakorn Nokkaew, Supatta Midpanon, Theerachart Leepasert, Pinsuda Viravathana  
-**Venue/category:** Cellulose  
-**Date:** 2026-12-06  
-**DOI:** `10.1007/s10570-026-07337-0`  
+**Authors:** Lijing Han, Sisi Cheng, Xiaojing Dai, Lixia Li, Jinzhong Ren, Jiacheng Xu, Haiyi Zhang, Yang Yang, Xunwen Xiao, Ruoyu Zhang  
+**Venue/category:** Chemical Engineering Journal  
+**Date:** 2027-01-01  
+**DOI:** `10.1016/j.cej.2026.184873`  
 **Source(s):** Crossref  
 **Keyword score:** 7  
 **Matched:** crosslink  
+
+---
+
+### 9. [Bridge-crosslinked superelastic MXene/cellulose nanofiber aerogels toward high-efficiency electromagnetic interference shielding and structural stability](https://doi.org/10.1016/j.carbon.2026.122382)
+
+**Authors:** Siyi Wang, Ruina Zhang, Yin Tao, Ran Sun, Baoshun Zhu, Hongyu Wei, Tiancheng Fu, Panbo Liu  
+**Venue/category:** Carbon  
+**Date:** 2027-01-01  
+**DOI:** `10.1016/j.carbon.2026.122382`  
+**Source(s):** Crossref  
+**Keyword score:** 7  
+**Matched:** crosslink  
+
+---
+
+### 10. [Ultraviolet-curable adhesive-induced nanocracked stretchable metal electrodes for dynamic sEMG signal acquisition](https://doi.org/10.1038/s41528-026-00668-9)
+
+**Authors:** Pengbo Xi, Xiyu Zhang, Xiaoli Zhao, Junru Zhang, Lequn Yuan, Yutong Xie, Xiang Song, Yijun Shi, Mingxin Zhang, Yanhong Tong, Qingxin Tang, Yichun Liu  
+**Venue/category:** npj Flexible Electronics  
+**Date:** 2026-12-07  
+**DOI:** `10.1038/s41528-026-00668-9`  
+**Source(s):** Crossref  
+**Keyword score:** 7  
+**Matched:** stretchable  
+
+---
+
+### 11. [Structure–Property Relationships and Drug Release Behavior of UV ‐Crosslinked Methacrylated Pluronic F‐127 Hydrogels for Intestinal Tissue Engineering](https://doi.org/10.1002/app.71887)
+
+**Authors:** Sercan Ensoylu, Aylin M. Deliormanlı, Harika Atmaca  
+**Venue/category:** Journal of Applied Polymer Science  
+**Date:** 2026-12-07  
+**DOI:** `10.1002/app.71887`  
+**Source(s):** Crossref  
+**Keyword score:** 7  
+**Matched:** crosslink  
+
+**Abstract**
+
+ABSTRACT Methacrylated Pluronic F‐127 (FMA)‐based hydrogels were developed as multifunctional platforms for controlled drug delivery and tissue engineering applications. The FMA polymer was synthesized via microwave‐assisted methacrylation of Pluronic F‐127, and its aqueous solutions were subsequently photo‐crosslinked under UV irradiation to generate stable hydrogel networks with tunable properties. Mechanical testing demonstrated a clear dependence of tensile and compressive behavior on polymer concentration (20–30 wt%), with higher concentrations providing enhanced mechanical strength. Swelling studies performed in phosphate‐buffered saline (PBS) and simulated intestinal fluid (SIF) at 37°C revealed concentration‐dependent fluid uptake and medium‐sensitive swelling behavior. Drug release experiments using 5‐fluorouracil (5‐FU) and vitamin B12 showed that release behavior can be modulated by polymer concentration and drug loading amount. Higher polymer content resulted in more sustained release profiles, whereas increased drug loading accelerated diffusion‐driven release. Kinetic analysis indicated diffusion‐ and relaxation‐controlled release mechanisms depending on loading conditions. In vitro cytotoxicity assays using HT‐29 colorectal adenocarcinoma cells and human intestinal fibroblasts revealed a cell‐type‐ and polymer concentration‐dependent cellular response. Overall, the developed hydrogels provide a tunable and mechanically stable platform suitable for controlled drug delivery and extrusion‐based tissue engineering applications.
+
+---
+
+### 12. [Phenolic Hydroxyl-Directed Selective Hydrogenation of Vanillin over Pd Catalyst Supported on Chitosan-Crosslinked Lignin](https://doi.org/10.1021/acssuschemeng.6c12086)
+
+**Authors:** Fangfang Wang, Ya Ma, Dingfu Wang, Yingdong Zhou, Shigang Su, Zhicheng Jiang, Bi Shi  
+**Venue/category:** ACS Sustainable Chemistry & Engineering  
+**Date:** 2026-12-07  
+**DOI:** `10.1021/acssuschemeng.6c12086`  
+**Source(s):** Crossref  
+**Keyword score:** 7  
+**Matched:** crosslink  
+
+**Abstract**
+
+Abstract Lignin nanoparticles offer intrinsic metal ion adsorption and reducing functionalities for catalyst support design, yet its poor colloidal stability and insufficient exposure of active phenolic hydroxyl groups limit catalytic performance. To address these issues, we electrostatically crosslink chitosan with sodium lignosulfonate to form uniform composite nanoparticles (CL) that stabilize the lignin framework and optimize the accessibility of phenolic hydroxyl groups. These exposed moieties anchor and reduce Pd2+ to Pd0 while preferentially binding the aldehyde group of vanillin (VAN) over the hydroxyl group of vanillyl alcohol (VAL), quantified by molecular dynamics of the interaction energies (−22.4 vs −12.5 kJ/mol). This adsorptive differentiation is what dictates the exceptional hydrogenation selectivity. The optimized Pd/C1L8 catalyst achieves 97.5% VAN conversion with 100% VAL selectivity at 40 °C for 60 min. This work establishes that exposing and stabilizing lignin's phenolic hydroxyl groups not only enables effective Pd anchoring but also enforces selectivity through aldehyde-specific adsorption, offering a generalizable strategy for precision hydrogenation of lignin-derived aldehydes.
+
+---
+
+### 13. [Geometric Patterning of Carbon Nanotube Networks for Wearable and Stretchable Strain Sensors with Tunable Sensing Performance](https://doi.org/10.1021/acsaelm.6c02363)
+
+**Authors:** Jaemin Choi, Jae Yeong Jang, Young Jung  
+**Venue/category:** ACS Applied Electronic Materials  
+**Date:** 2026-12-07  
+**DOI:** `10.1021/acsaelm.6c02363`  
+**Source(s):** Crossref  
+**Keyword score:** 7  
+**Matched:** stretchable  
+
+**Abstract**
+
+Abstract Recent advances in stretchable strain sensors have focused on enhancing sensitivity using elastomer matrices and functional nanomaterials. However, tuning both sensitivity and sensing range remains challenging. In this study, we developed a carbon nanotube (CNT)/Ecoflex-based resistive strain sensor to systematically tune sensing performance through laser-assisted geometric patterning of the conductive pathway. The developed CNT geometric-n-leg (CG-nL) design changes the effective length of the conductive pathway. Under tensile strain, deformation-induced reconfiguration of the CNT network occurs along the extended conductive pathway, resulting in an increased resistance variation. The CG-3L sensor exhibited the highest sensitivity, with a gauge factor (GF) of 9.95, whereas the CG-1L sensor achieved a GF of 6.37 while maintaining a relatively wide sensing range of approximately 150%. The CG-3L sensor exhibited low hysteresis and stable operation over 1000 loading cycles. At 25% strain, its rise and fall times were 0.54 and 0.58 s, respectively. Finally, the sensors were applied to wearable motion monitoring, smart glove-based American Sign Language recognition, and smart sleeve-based robot teleoperation. These results demonstrate that geometric patterning of the conductive pathway provides a means of tuning strain-sensing performance and highlight the potential of the developed sensors for next-generation wearable electronics and human−machine interfaces.
 
 ---
