@@ -1,118 +1,78 @@
-# OLED / TADF Daily Literature Tracker — 2026-12-08
+# OLED / TADF Daily Literature Tracker — 2026-12-10
 
-- **New candidate records across sources:** 158
-- **Papers passing keyword filter:** 9
+- **New candidate records across sources:** 39
+- **Papers passing keyword filter:** 5
 - **Sources:** Semantic Scholar, Crossref, arXiv
 - **Cost:** $0 (no paid API / no LLM)
 
 ## New papers
 
-### 1. [Hydroxyethyl starch-regulated polymerizable deep eutectic networks for DLP-printed stretchable ionotronics](https://doi.org/10.1016/j.colsurfa.2026.142501)
+### 1. [Ultra-Broadband Achromatic Continuously Tunable Varifocal Metalens Based on Stretchable Bilayer Metasurfaces](https://doi.org/10.1364/ome.620136)
 
-**Authors:** Haoying Zhu, Xiaoxue Fu, Jingya Cui, Chang Gao, Kang Wang, Junlong Hao, Lanxing Du, Miao Zuo  
-**Venue/category:** Colloids and Surfaces A: Physicochemical and Engineering Aspects  
-**Date:** 2027-03-01  
-**DOI:** `10.1016/j.colsurfa.2026.142501`  
+**Authors:** Binpeng Cheng, Ying Yang, Manyu Li, Zhenyu Wang, Bin Ren, Shuai Wang  
+**Venue/category:** Optical Materials Express  
+**Date:** 2026-12-09  
+**DOI:** `10.1364/ome.620136`  
 **Source(s):** Crossref  
 **Keyword score:** 7  
 **Matched:** stretchable  
 
 ---
 
-### 2. [A bio-inspired crosslinked sodium alginate-tannic acid protective layer for ultra-long-life aqueous zinc-ion batteries](https://doi.org/10.1016/j.est.2026.126133)
+### 2. [Stretchable Knitted Stem Cell Scaffolds for Expedited Tissue Regeneration Using Bioinspired Smart Textiles](https://doi.org/10.1115/smasis2026-189298)
 
-**Authors:** Yue Chen, Jiansheng Guo, Chongwen Yu, Ge Li  
-**Venue/category:** Journal of Energy Storage  
-**Date:** 2027-02-01  
-**DOI:** `10.1016/j.est.2026.126133`  
-**Source(s):** Crossref  
-**Keyword score:** 7  
-**Matched:** crosslink  
-
----
-
-### 3. [Graphitic carbon nitride modified and thiourea crosslinked graphene oxide composite membranes for high-salinity water desalination by pervaporation with low vacuum degrees](https://doi.org/10.1016/j.carbon.2026.122227)
-
-**Authors:** Wenxuan Du, Dong Wei, Yuelei Gu, Yufeng Liu, Shaotong Liang, Minghan Li, Xing Lin, Chengzhen Sun  
-**Venue/category:** Carbon  
-**Date:** 2027-01-01  
-**DOI:** `10.1016/j.carbon.2026.122227`  
-**Source(s):** Crossref  
-**Keyword score:** 7  
-**Matched:** crosslink  
-
----
-
-### 4. [Fabrication of physico-chemical dual-crosslinked PVA/nano-SiO2 hydrogel and its synergistic mitigation mechanism of salt-freeze-thaw coupled deterioration for cement-based materials](https://doi.org/10.1016/j.conbuildmat.2026.149145)
-
-**Authors:** Qiong Feng, Hongxi Wang, Xiangchen Zhu, Mingyi Zhang, Yunsheng Zhang, Chong Wang  
-**Venue/category:** Construction and Building Materials  
-**Date:** 2027-01-01  
-**DOI:** `10.1016/j.conbuildmat.2026.149145`  
-**Source(s):** Crossref  
-**Keyword score:** 7  
-**Matched:** crosslink  
-
----
-
-### 5. [Spiderweb‐Inspired Conformable Stretchable Electronic Skin for Tactile Force and Softness Perception (Adv. Funct. Mater. 98/2026)](https://doi.org/10.1002/adfm.79768)
-
-**Authors:** Ketong Gao, Haruki Nakamura, Atsushi Nitta, Naruhito Seimiya, Yanpeng Li, Yan Xuan, Kuniharu Takei  
-**Venue/category:** Advanced Functional Materials  
-**Date:** 2026-12-08  
-**DOI:** `10.1002/adfm.79768`  
+**Authors:** Steven R. Gillmer, Lani Lee, Erin Doran, Emily Holtzman, Sungeun K. Jeon, Fan Liu, Ming Guo  
+**Venue/category:** ASME 2026 Conference on Smart Materials, Adaptive Structures and Intelligent Systems  
+**Date:** 2026-12-09  
+**DOI:** `10.1115/smasis2026-189298`  
 **Source(s):** Crossref  
 **Keyword score:** 7  
 **Matched:** stretchable  
-
----
-
-### 6. [In vitro and in vivo assessment of poly(methyl vinyl ether-co-maleic acid) crosslinked with poly(ethylene glycol)-based hydrogel-forming microarray patches: polymer leaching, network integrity, and water content](https://doi.org/10.1007/s13346-026-02232-4)
-
-**Authors:** Qonita Kurnia Anjani, Eneko Larrañeta, Yidan Luo, Andang Miatmoko, Rifda Tarimi Octavia, Maria Galleri, Ahmad Zainul Muttaqin, Febri Annuryanti, Ryan F. Donnelly  
-**Venue/category:** Drug Delivery and Translational Research  
-**Date:** 2026-12-08  
-**DOI:** `10.1007/s13346-026-02232-4`  
-**Source(s):** Crossref  
-**Keyword score:** 7  
-**Matched:** crosslink  
-
----
-
-### 7. [Heat transfer enhancement in magnetohydrodynamic radiative Maxwell nanofluid flow over an exponentially stretchable surface with variable viscosity and wall slip](https://doi.org/10.1186/s11671-026-05160-x)
-
-**Authors:** Attia Boudjemline, Jihad Younis, Aaqib Majeed, Cyrus Raza Mirza, Alsamani A M Salih, Rabeh Abbassi, Nidhal Ben Khedher, Nouman Ijaz, Ali N. A. Koam  
-**Venue/category:** Discover Nano  
-**Date:** 2026-12-08  
-**DOI:** `10.1186/s11671-026-05160-x`  
-**Source(s):** Crossref  
-**Keyword score:** 7  
-**Matched:** stretchable  
-
----
-
-### 8. [Cu2+-crosslinked sodium alginate/graphene oxide functionalized separator for high-performance chloride ion batteries](https://doi.org/10.1021/acsaem.6c02729.s001)
-
-**Date:** 2026-12-08  
-**DOI:** `10.1021/acsaem.6c02729.s001`  
-**Source(s):** Crossref  
-**Keyword score:** 7  
-**Matched:** crosslink  
-
----
-
-### 9. [Amine-and phosphate-functionalized graphene in P3HT nanocomposite active layers for solution-processed organic photodetectors](https://doi.org/10.1088/1402-4896/aecc0c)
-
-**Authors:** Minakshi Sharma, Chandra M Singh Negi, Parvez A Alvi, G Sharma, Pradyut Anand  
-**Venue/category:** Physica Scripta  
-**Date:** 2026-12-08  
-**DOI:** `10.1088/1402-4896/aecc0c`  
-**Source(s):** Crossref  
-**Keyword score:** 6  
-**Matched:** solution-processed  
 
 **Abstract**
 
-Abstract Pristine graphene (G), amine-functionalized graphene (AG) and phosphate-functionalized graphene (PG) were incorporated at 2 wt% into poly(3-hexylthiophene) (P3HT), and the resulting nanocomposites were evaluated as active layers of solution-processed organic photodetectors with the architecture ITO/PEDOT:PSS/active layer/ZnO/Al. Field-emission scanning electron microscopy (FESEM) with energy-dispersive X-ray spectroscopy (EDS), X-ray diffraction (XRD), UV–Vis absorption and Raman spectroscopy were used to examine the morphology, structure and optical response of the films. All composites showed broadened absorption and a lower apparent optical band gap (1.76–1.79 eV) than pristine P3HT (1.97 eV), and narrowing of the P3HT C=C Raman band indicated improved molecular order. Under white-light illumination of 100 mW cm−2 at −2 V, the PG-P3HT device exhibited the highest responsivity (2.28 mA W−1) and shot-noise-limited specific detectivity (1.05 × 109 Jones), owing to a dark current that remained close to that of pristine P3HT. All devices showed apparent diode ideality factors of 2.7–3.4, indicative of trap-assisted recombination, and the AG-P3HT device showed the highest reverse saturation current. Impedance spectroscopy in the dark at 0 V yielded the largest recombination resistance (1.008 × 105 Ω) and the longest effective carrier lifetime (3.0 ms) for the PG-P3HT device, in agreement with its Bode characteristic frequency, whereas the AG-P3HT device was dominated by aggregation-related leakage. Combined XRD and Raman analysis showed that the graphene derivatives increase the intrachain order of P3HT without changing its π–π stacking distance. The superior behaviour of PG-P3HT is attributed mainly to the non-percolating dispersion of PG in the polymer matrix, which suppresses shunt pathways and recombination, whereas restacked AG aggregates, identified by the strongest graphitic (002) reflection, form low-resistance leakage paths. Because the energy alignment reported for amine-doped graphene would favour electron extraction more than that of phosphorus-containing graphene, the device ranking is governed by the dispersion state rather than by energetics.
+Abstract Expediting the recovery of skin, muscles, and other soft tissues is a critical need in regenerative medicine, especially for trauma patients and individuals with chronic injuries. Stem cell scaffolds that localize therapeutic cells to wound sites offer significant healing potential, but conventional designs often fail under dynamic mechanical conditions that tissues experience. Excessive strain can cause seeded cells to detach or die, triggering inflammation, inadvertent immune responses, and secondary injury during rehabilitation. This work introduces bioinspired, stretchable knitted stem cell scaffolds engineered as smart textiles to enhance cell survivability under deformation while mimicking the biomechanical properties of human soft tissue. Knitted scaffolds leverage the mechanical advantages of knit architectures, which emulate the “uncrimping” and “unfolding” behavior of natural soft tissues. Unlike traditional scaffolds that stretch uniformly, knitted structures shield cells from harmful micro-level stretching during deformation. This biomimetic approach enables the scaffold to flex under strain while maintaining a protective environment for seeded cells. The adaptability of knit designs also allows for tunable mechanical properties, matching the biomechanical profiles of various tissue types with variable elasticities. This flexibility positions knitted scaffolds as a promising platform for regenerative medicine and advanced healthcare.
+
+---
+
+### 3. [Intrinsic High Elastic Dielectrics from DualFluorinated Polyurethane Urea Enable LowVoltage Stretchable Organic Transistors](https://doi.org/10.1021/acsami.6c19431.s001)
+
+**Date:** 2026-12-09  
+**DOI:** `10.1021/acsami.6c19431.s001`  
+**Source(s):** Crossref  
+**Keyword score:** 7  
+**Matched:** stretchable  
+
+---
+
+### 4. [Sustainable adsorptive removal of Nile blue from water using a reusable TA-ODA COF/ZnO composite](https://doi.org/10.1186/s13065-026-01964-1)
+
+**Authors:** Ahmed M. Abdelaal, Rawan M. A. Mahmoud, Reham H. Tammam, Gehad G. Mohamed, Reem G. Deghadi  
+**Venue/category:** BMC Chemistry  
+**Date:** 2026-12-09  
+**DOI:** `10.1186/s13065-026-01964-1`  
+**Source(s):** Crossref  
+**Keyword score:** 5  
+**Matched:** cross-link  
+
+**Abstract**
+
+Abstract Covalent organic frameworks (COFs) constitute a comparatively recent category of porous materials built from lightweight elements such as carbon, oxygen, and nitrogen, which are connected through covalent bonds. In this work, a composite consisting of a COF and metal oxide nanoparticles was synthesized. The TA-ODA COF was obtained through the polycondensation of 4,4′-oxydianiline (ODA) with terephthaldehyde (TA), forming a highly cross-linked, microporous, and structured imine-linked COF. The synthesized TA-ODA COF and its ZnO composite (TA-ODA COF/ZnO) were characterized in terms of surface morphology, particle dimensions, and crystalline structure using infrared spectroscopy (IR), scanning electron microscopy (SEM), X-ray diffraction (XRD), transmission electron microscopy (TEM), and Brunauer–Emmett–Teller (BET) surface area analysis. The TA-ODA COF/ZnO composite exhibited a high specific surface area of 1429.77 m 2 g −1 together with a hierarchical porous structure. Both TA-ODA COF and TA-ODA COF/ZnO were investigated as adsorbents for removing the cationic Nile blue dye from solution. The composite achieved an adsorption efficiency of 98.80%, which was higher than that of the pristine TA-ODA COF. The incorporation of metal oxide into the TA-ODA COF enhanced the adsorption capacity of the resulting material. The TA-ODA COF/ZnO composite exhibited a gradual decline in dye removal efficiency over four reuse cycles, from 98.2% in the first cycle to 90%, 81%, and 50% in the subsequent cycles, indicating moderate reusability. Isotherm and kinetic analyses indicated that the adsorption was predominantly physical in nature and followed the Freundlich isotherm and pseudo-second-order kinetic models, while boundary-layer (film) diffusion was identified as the rate-determining step.
+
+---
+
+### 5. [Comparative evaluation of the adsorption performance of sustainable bio-based polymers for methylene blue removal: The case of β-cyclodextrin, arabic gum, and starch in synthetic squeous solutions](https://doi.org/10.35208/ertjournal.470)
+
+**Authors:** Mourad Roudi Chemaa, Mohamed Khamar, Abderrahmane Nounah, Fatima Benradi, Khaoula Doughmi  
+**Venue/category:** Environmental Research and Technology  
+**Date:** 2026-12-09  
+**DOI:** `10.35208/ertjournal.470`  
+**Source(s):** Crossref  
+**Keyword score:** 5  
+**Matched:** crosslink  
+
+**Abstract**
+
+Industrial wastewater pollution, particularly from the textile sector, remains a critical environmental issue requiring efficient and sustainable treatment approaches. In this study, crosslinked polysaccharide-based adsorbents were developed from β-Cyclodextrin (β-CD), Arabic Gum (AG), and Starch (ST) using citric acid (CA) to produce water-insoluble materials for the removal of Methylene Blue (MB) from aqueous solutions. The synthesized adsorbents were characterized by (FTIR), (SEM), (BET) surface analysis, and (UV–Vis) spectroscopy. N₂ adsorption isotherms revealed type I behavior according to IUPAC classification, indicating predominantly microporous structures with adsorption occurring mainly through micropore filling. Batch adsorption experiments were conducted by varying pH, adsorbent dosage, initial dye concentration, temperature, and contact time. The adsorption process was best described by the Langmuir isotherm and pseudo-second-order (PSO) kinetic model, suggesting monolayer coverage on a homogeneous surface. Among the materials, CA/β-CD) exhibited the highest removal efficiency (98.33%), followed by CA/AG (97.03%) and CA/ST (93.59%). Thermodynamic parameters (ΔG°, ΔH°, ΔS°) indicated that the adsorption process is spontaneous and exothermic, with ΔH° values ranging from (−8.76 to −21.84 kJ·mol⁻¹), confirming the predominance of physical interactions. Regeneration studies demonstrated that the adsorbents retained removal efficiencies above (86%) after five cycles. Overall, these results highlight that the developed crosslinked polysaccharide-based materials are efficient, cost-effective, and environmentally friendly adsorbents for dye removal, offering a promising alternative for industrial wastewater treatment.
 
 ---
