@@ -1,52 +1,60 @@
-# OLED / TADF Daily Literature Tracker — 2026-12-13
+# OLED / TADF Daily Literature Tracker — 2026-12-14
 
-- **New candidate records across sources:** 9
-- **Papers passing keyword filter:** 3
+- **New candidate records across sources:** 262
+- **Papers passing keyword filter:** 4
 - **Sources:** Semantic Scholar, Crossref, arXiv
 - **Cost:** $0 (no paid API / no LLM)
 
 ## New papers
 
-### 1. [Embedded AgNW/PDMS Stretchable Transparent Electrodes via Solution-Processed ZnO Sacrificial-Layer Wet Transfer](https://doi.org/10.1007/s13391-026-00675-y)
+### 1. [UV-crosslinked acrylate composite membranes for CO2/SF6 separation: Formulation, gas transport and response to ozone](https://doi.org/10.1016/j.polymer.2026.131253)
 
-**Authors:** Eunhyeong Park, Eunyeong Yang, Seungheon Lee, Yejun Song, Jehee Park, Kyojin Ku, Sangyeob Lee, Choong-Heui Chung  
-**Venue/category:** Electronic Materials Letters  
-**Date:** 2026-12-12  
-**DOI:** `10.1007/s13391-026-00675-y`  
-**Source(s):** Crossref  
-**Keyword score:** 13  
-**Matched:** stretchable, solution-processed  
-
----
-
-### 2. [Interface engineering in solution-processed 2D materials: from synthesis to device performance](https://doi.org/10.1039/d6lf00222f)
-
-**Authors:** Alisha Gogia, Daniela R. Radu  
-**Venue/category:** RSC Applied Interfaces  
+**Authors:** Zidi Hao, Ruona Li, Lixue Liu, Jiahao You, Yilin Wang, Chen Chen, Yiming Xiao, Lei Zhang  
+**Venue/category:** Polymer  
 **Date:** 2027-01-01  
-**DOI:** `10.1039/d6lf00222f`  
+**DOI:** `10.1016/j.polymer.2026.131253`  
 **Source(s):** Crossref  
-**Keyword score:** 6  
-**Matched:** solution-processed  
-
-**Abstract**
-
-Interface hierarchy governs solution-processed 2D materials, linking synthesis chemistry to film assembly and ultimately device performance.
+**Keyword score:** 7  
+**Matched:** crosslink  
 
 ---
 
-### 3. [Blue light-cured thiol-ene fish gelatin as a tunable hydrogel platform for periodontitis therapy](https://doi.org/10.1038/s41598-026-82045-0)
+### 2. [In-built spiral hydrogel fibers via viscoelastic microfluidic spinning for all-soft, stretchable ionotronic sensors](https://doi.org/10.1016/j.cej.2026.185107)
 
-**Authors:** Emma de Meij, Nele Pien, Marguerite Meeremans, Tatyana Auvermann, Juergen Siepmann, Florence Siepmann, Khoon Lim, Catharina De Schauwer, Sandra Van Vlierberghe  
-**Venue/category:** Scientific Reports  
-**Date:** 2026-12-12  
-**DOI:** `10.1038/s41598-026-82045-0`  
+**Authors:** Pengle Cao, Hui Qiu, Huanxue Su, Wenhui Shi, Zhen Wang, Jian Yang, Zhong-Peng Lv, Tianpeng Ding, Xiao-Qiao Wang  
+**Venue/category:** Chemical Engineering Journal  
+**Date:** 2027-01-01  
+**DOI:** `10.1016/j.cej.2026.185107`  
+**Source(s):** Crossref  
+**Keyword score:** 7  
+**Matched:** stretchable  
+
+---
+
+### 3. [Angiopep-2-conjugated, SMCC-crosslinked phycocyanin nanoparticles promote scarless-like wound healing in mice via LRP1-targeted intracellular delivery](https://doi.org/10.1016/j.nano.2026.103073)
+
+**Authors:** Xin Zhuo, Jinzhan Yao, Shuting Cheng, Lina Qiao, Zhou Jiang, Hanmin Liu  
+**Venue/category:** Nanomedicine: Nanotechnology, Biology and Medicine  
+**Date:** 2027-01-01  
+**DOI:** `10.1016/j.nano.2026.103073`  
+**Source(s):** Crossref  
+**Keyword score:** 7  
+**Matched:** crosslink  
+
+---
+
+### 4. [Polyrotaxane-Based Slidable Interfaces for Mitigating Stress Concentration in Fatigue-Resistant Elastomer Composites](https://doi.org/10.1021/acs.macromol.6c02942)
+
+**Authors:** Meili Song, Yue Gong, Qi Jin, Peng Fu, Deshuo Kong, Ruichun Du, Xinxin Jin, Qiuhong Zhang, Xudong Jia  
+**Venue/category:** Macromolecules  
+**Date:** 2026-12-14  
+**DOI:** `10.1021/acs.macromol.6c02942`  
 **Source(s):** Crossref  
 **Keyword score:** 5  
 **Matched:** crosslink  
 
 **Abstract**
 
-Abstract Periodontitis (PD) remains a leading cause of tooth loss in both humans and horses. In this study, a visible-light crosslinkable, norbornene-functionalized fish gelatin (GelNB) platform is developed for in situ periodontal tissue engineering. We evaluated the effect of thiolated crosslinkers (DTT vs. GelSH) on GelNB hydrogels crosslinked using a dental lamp in the presence of a Ruthenium/SPS photo-initiator system. Dental pulp mesenchymal stromal cells (DP-MSCs) were encapsulated to assess cytocompatibility, proliferation, and osteogenic potential over 21 days. GelNB-GelSH hydrogels exhibited a superior storage modulus (G’), similar gel fraction (> 85%) and mass swelling properties. When compared to UV-initiated systems (7.8 kPa), Ru/SPS-initiated hydrogels (0.2 mM Ru/4 mM SPS) surpassed the maximum storage modulus (8.7 kPa). This suggests Ru/SPS facilitates efficient thiol-ene polymerization under blue light stimulation. Biologically, after a 7-day recovery phase DP-MSC viability remained stable (> 80%) and a 4-fold metabolic increase was observed by day 14. Osteogenic analysis confirmed a transition from ALP activity (day 7) to robust calcium mineralization (day 14). The GelNB-GelSH platform supports DP-MSC progression to mineralized matrix deposition. Utilizing a standard dental light source for rapid hydrogel formation, this system offers a clinically translatable strategy for periodontal implants.
+Abstract Elastomer composites suffer interfacial stress concentration from the modulus mismatch between rigid fillers and the soft matrix, making the soft−hard interface preferential for crack initiation and propagation under cyclic loading. To address this issue, we selectively enrich polyrotaxane at the interfaces between polystyrene (PS) microspheres and the acrylate matrix. The topological structure of polyrotaxane is employed to construct a dynamic interfacial layer with slidable crosslinking on the surfaces of PS microspheres. The dynamic interfacial layer is termed as the slidable-crosslinking interface. Therefore, effective dispersion and dissipation of interfacial stress can be realized through the sliding of cyclodextrins along PEG chains. On the one hand, the sliding of polyrotaxane generates intermolecular friction, thereby dissipating energy. On the other hand, under small strains, the polyrotaxane serves as topological crosslinks to maintain interfacial rigidity for efficient load transfer; under large deformation, its sliding redistributes the interfacial stress concentration throughout a broader polymer network. This dual mechanism synergistically enhances the material’s resistance to fatigue crack propagation and interfacial stability. Experimentally, the slidable-crosslinking interface increased the fatigue threshold from 126 to 1731 J/m2, while the stretchability of the elastomer composite also enhanced from below 800% to over 3000%. This strategy offers a molecular engineering route to resolve the interfacial mechanical mismatch and stress concentration between rigid fillers and the soft matrix, while simultaneously improving the fatigue resistance of the composites.
 
 ---
