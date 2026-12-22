@@ -1,255 +1,208 @@
-# OLED / TADF Daily Literature Tracker — 2026-12-21
+# OLED / TADF Daily Literature Tracker — 2026-12-22
 
-- **New candidate records across sources:** 493
-- **Papers passing keyword filter:** 18
+- **New candidate records across sources:** 175
+- **Papers passing keyword filter:** 14
 - **Sources:** Semantic Scholar, Crossref, arXiv
 - **Cost:** $0 (no paid API / no LLM)
 
 ## New papers
 
-### 1. [Clarifying the antibacterial mechanism of a dual-crosslinked cellulose-based hydrogel: Comment on “Dual cross-linked cellulose-based hydrogel enables antibacterial-antioxidant synergy for diabetic wound healing”](https://doi.org/10.1016/j.carbpol.2026.126143)
+### 1. [Molecular Engineering of a Non-TADF Scaffold toward Efficient TADF Emitters through Donor Fusion and Acceptor Modulation](https://doi.org/10.1021/acsaom.6c00666)
 
-**Authors:** Ángel Serrano-Aroca  
-**Venue/category:** Carbohydrate Polymers  
-**Date:** 2027-01-01  
-**DOI:** `10.1016/j.carbpol.2026.126143`  
+**Authors:** Sandhyarani Pal, Gyana Prakash. Nanda, Thamodharan Viswanathan, Pachaiyappan Rajamalli  
+**Venue/category:** ACS Applied Optical Materials  
+**Date:** 2026-12-22  
+**DOI:** `10.1021/acsaom.6c00666`  
 **Source(s):** Crossref  
-**Keyword score:** 14  
-**Matched:** crosslink, cross-link  
-
----
-
-### 2. [Substituent-Controlled Modulation of TADF and RTP in Carbazole-Based Organic Materials](https://doi.org/10.1021/acs.jpcc.6c05750)
-
-**Authors:** Komal Vasant Barhate, K. R. S. Chandrakumar, Neeraj Agarwal  
-**Venue/category:** The Journal of Physical Chemistry C  
-**Date:** 2026-12-21  
-**DOI:** `10.1021/acs.jpcc.6c05750`  
-**Source(s):** Crossref  
-**Keyword score:** 13  
-**Matched:** thermally activated delayed fluorescence, tadf  
+**Keyword score:** 21  
+**Matched:** thermally activated delayed fluorescence, tadf, oled, organic light-emitting diode, emissive layer  
 
 **Abstract**
 
-Abstract Carbazole as a versatile organic scaffold for innovative materials, has been widely explored for achieving purely organic thermally activated delayed fluorescence (TADF) and room-temperature phosphorescence (RTP). Herein, a systematic series of N-substituted carbazole derivatives, featuring electron-donating and electron-withdrawing aryl groups at the 3,6-positions, was synthesized to investigate substituent-driven modulation of the singlet–triplet energy gap (ΔEST). Moving from electron-withdrawing to electron-donating substituents leads to a reduction of ΔESTexp from 0.62 to 0.27 eV (MeTHF) and the emergence of TADF behavior. CBZ-Ph-OCH3 and CBZ-Ph-DPA exhibited clear TADF signatures in mCP-doped (5 wt %) films with delayed emission lifetimes of 107–149 μs, consistent with ΔEST tuning. All six derivatives show persistent phosphorescence in frozen MeTHF at 77 K, with the longest lifetime components of 0.30 s (CBZ-Ph–COCH3) to 1.62 s (CBZ-Ph-DPA) and an afterglow lasting up to 15 s. In the solid state, the powders show room-temperature phosphorescence with delayed lifetimes in the μs–ms range at 300 K, and CBZ-Ph–Cbz shows the brightest solid-state emission (ΦPL = 30.8%) and ultralong phosphorescence at 80 K (380 ms). Quantum-chemical calculations show that the difference in permanent dipole moments between the lowest triplet and the ground state (ΔμST) increases as ΔEST decreases.
+Abstract Optimizing the molecular design of organic emitters is crucial for achieving high-performance organic light-emitting diodes (OLEDs). In this work, we report a strategic “double functionalization” approach to induce delayed fluorescence in a nonthermally activated delayed fluorescence (TADF) scaffold. The reference molecule, 4BPy-Cz, featuring a carbazole (Cz) donor, is a known non-TADF emitter with a large singlet–triplet energy gap (ΔEST) and a low photoluminescence quantum yield (ΦPL). By replacing the Cz moiety with indolocarbazole (ICz), which can be viewed as a fused form of two Cz units sharing a common benzene ring, the structurally modified emitter, 4BPy-ICz, exhibits robust TADF properties. A vacuum-deposited OLED utilizing 4BPy-ICz as the emissive layer achieved a maximum external quantum efficiency (EQEmax) of 13.5%, marking a threefold improvement over the 4.2% efficiency of the 4BPy-Cz device. Furthermore, by changing the nitrogen atom position in the acceptor unit, a second doubly functionalized emitter, 2BPy-ICz, was developed, yielding a further increased EQEmax of 19.8%. These findings underscore the effectiveness of donor fusion and double functionalization as a powerful design principle for converting conventional fluorophores into high-efficiency TADF emitters, providing a clear pathway for the development of next-generation optoelectronic materials.
 
 ---
 
-### 3. [From Thermally Activated Delayed Fluorescence to Room Temperature Phosphorescence in Spirofluorene-Bridged N-Heterotriangulenes upon Substitution](https://doi.org/10.1039/d6qm00803h)
+### 2. [Higher-lying long-range charge-transfer assisted MR-TADF emitters enable high-efficiency OLEDs with narrowband emission](https://doi.org/10.1016/j.cclet.2026.113549)
 
-**Authors:** Angelina Jocic, Anna Weidlich, Mahni Fatahi, Jiska Dannenberger, Frank - Rominger, Andreas Dreuw, Eli Zysman-Colman, Milan Kivala  
-**Venue/category:** Materials Chemistry Frontiers  
-**Date:** 2027-01-01  
-**DOI:** `10.1039/d6qm00803h`  
+**Authors:** Qianyu Dong, Wei Ping, Hongxuan Liu, Lei Hua, Jinyang Zhao, Shuai Tang, Qilin Jiang, Chuanbin Wang, Junjie Wang, Shian Ying, Shouke Yan, Yuchao Liu et al.  
+**Venue/category:** Chinese Chemical Letters  
+**Date:** 2027-03-01  
+**DOI:** `10.1016/j.cclet.2026.113549`  
+**Source(s):** Crossref  
+**Keyword score:** 11  
+**Matched:** tadf, oled  
+
+---
+
+### 3. [Unveiling Charge-Accumulation-Driven Degradation and Guest-Assisted Stabilization in Hot-Exciton Blue Fluorescent OLEDs through Capacitance Analysis and Aging-Dependent Exciton Dynamics](https://doi.org/10.1021/acsphotonics.6c02753)
+
+**Authors:** Yuheng Yan, Xianfeng Qiao, Yue Yu, Dezhi Yang, Qian Sun, Yanfeng Dai, Lei Ying, Yuguang Ma, Dongge Ma  
+**Venue/category:** ACS Photonics  
+**Date:** 2026-12-22  
+**DOI:** `10.1021/acsphotonics.6c02753`  
 **Source(s):** Crossref  
 **Keyword score:** 9  
-**Matched:** thermally activated delayed fluorescence  
+**Matched:** oled, organic light-emitting diode, emitting layer  
 
 **Abstract**
 
-Two novel spiro-fluorene-bridged N-heterotriangulenes substituted with either cyano- or 4-cyanophenyl groups at the peripheral fluorenyl flanks were synthesized via different synthetic approaches and investigated in solution and in rigid polymer...
+Abstract Hot-exciton emitters provide a promising route toward efficient blue fluorescent organic light-emitting diodes (OLEDs) by enabling triplet harvesting through high-lying reverse intersystem crossing while maintaining theoretical 100% exciton utilization, short excited-state lifetime, and low efficiency roll-off. However, their degradation behaviors under continuous electrical operation remain insufficiently understood. Here, the aging behaviors of blue fluorescent OLEDs based on two anthracene-derived hot-exciton emitters, PAF and PAFN, are systematically investigated by combining capacitance analysis with aging-dependent exciton dynamics. The previously reported imbalance between electron and hole mobilities, together with the interfacial biased exciton-related emission revealed by phosphorescent sensing-layer measurements, suggests that asymmetric charge transport and possible interfacial charge accumulation may contribute to device degradation. During aging, the evolution of the capacitance response and exciton dynamics reveals progressively enhanced trap-assisted carrier losses, accompanied by reduced effective exciton generation and increased exciton–polaron quenching, which collectively contribute to the rapid efficiency and luminance decay of the device. Introducing the fluorescent guest BD into the hot-exciton emitting layer substantially improves both efficiency and operational stability of the device. The capacitance and transient electroluminescence analyses suggest that the doped BD modifies the charge-storage and recombination dynamics within the emitting layer, thereby mitigating localized carrier accumulation and reducing the residence probability of carriers on the hot-exciton molecules. Consequently, the operational lifetimes of the doped PAF- and PAFN-based devices are enhanced by 53.4 and 145.6 times, respectively, compared with the corresponding undoped devices. This study establishes a correlation between charge accumulation, trap-assisted carrier losses, and exciton–polaron interactions in the investigated PAF- and PAFN-based OLEDs, providing insights into degradation pathways associated with pronounced carrier-transport imbalance and demonstrating the potential of guest-assisted charge and exciton management for improving device stability.
 
 ---
 
-### 4. [Quantification of Maillard reaction products and crosslinked amino acids in commercial aquaculture feed](https://doi.org/10.1016/j.aqrep.2026.104004)
+### 4. [Intrinsic limitations of a single-layer polychromatic metalens for virtual reality visors](https://doi.org/10.1364/optica.613697)
 
-**Authors:** Abel Roijakkers, Gijs J.C. Vreeke, Peter A. Wierenga, Johan W. Schrama  
-**Venue/category:** Aquaculture Reports  
-**Date:** 2027-03-01  
-**DOI:** `10.1016/j.aqrep.2026.104004`  
+**Authors:** Myunghoo Lee, Ben Nguyen, Zhihao Zhou, Prannav Jayashanker, Shane Colburn, Ethan Tseng, Felix Heide, Praneeth Chakravarthula, Arka Majumdar, Johannes E. Fröch  
+**Venue/category:** Optica  
+**Date:** 2026-12-22  
+**DOI:** `10.1364/optica.613697`  
+**Source(s):** Crossref  
+**Keyword score:** 8  
+**Matched:** oled, rgb oled  
+
+**Abstract**
+
+Virtual and augmented reality (VR/AR) visors require compact and lightweight optics to ensure optimal comfort during extended wear. Metalenses have been proposed as ultrathin replacements for bulky refractive eyepieces. These subwavelength-patterned surfaces encode a designed phase mask into a dielectric scatterer geometry. Although typically associated with strong chromatic aberrations, various designs have emerged that claim to solve this issue, and their performance was usually assessed using point spread function (PSF) and modulation transfer function (MTF) measurements. However, whether these isolated metrics accurately predict the performance of a real VR system remains an open question. Here, we design, fabricate, and characterize a single-layer silicon nitride metalens optimized for the three emission peaks of an RGB OLED display, and benchmark it against refractive and Fresnel eyepieces. Under coherent illumination, the metalens exhibits a tightly confined PSF and an MTF comparable to that of a refractive lens of the same f-number, suggesting excellent optical performance. However, when evaluated in a realistic system-level VR testbed incorporating incoherent OLED illumination, a dynamic-pupil eye model, and near-eye-relevant focal lengths, the same device exhibits pronounced ghosting and background haze. We show that these artifacts arise from the intrinsic multifocal nature of polychromatic diffractive focusing and demonstrate that common mitigation strategies such as narrowband filtering and long-focal-length relay optics merely mask, rather than resolve, the issue. Our results establish that the evaluation conditions used in prior metalens VR demonstrations systematically conceal artifacts that only emerge under realistic operating conditions, and that system-level benchmarking is essential for an accurate assessment of meta-optics for near-eye displays.
+
+---
+
+### 5. [Disulfide-crosslinked hyaluronic acid nanogels with redox/ultrasound dual responsiveness for chemo-sonodynamic tumor immunotherapy](https://doi.org/10.1016/j.jcis.2026.142237)
+
+**Authors:** Qingxuan Meng, Qian Wang, Jun Du, Senqiang Zhu, Rui Liu, Yuhao Li  
+**Venue/category:** Journal of Colloid and Interface Science  
+**Date:** 2027-05-01  
+**DOI:** `10.1016/j.jcis.2026.142237`  
 **Source(s):** Crossref  
 **Keyword score:** 7  
 **Matched:** crosslink  
 
 ---
 
-### 5. [Preparation and properties of nanofiltration membranes of crosslinked carboxymethyl cellulose and β-cyclodextrin for removal of natural organic pollutants](https://doi.org/10.1016/j.seppur.2026.141263)
+### 6. [Crown ether functionalized crosslinked amino-polybenzimidazole membrane for high-temperature proton exchange membrane fuel cells](https://doi.org/10.1016/j.ces.2026.125906)
 
-**Authors:** Kaiqiang Cao, Shaoqi Zhang, Shuai Zhou, Yuanyuan Tang, Quangang Cheng, Zheng Cao, Chuanjie Fang, Baoku Zhu, Ziran Zhu  
-**Venue/category:** Separation and Purification Technology  
-**Date:** 2027-03-01  
-**DOI:** `10.1016/j.seppur.2026.141263`  
+**Authors:** Yu-Hao Zhang, Gao-Fei Pan, Junjie Cui, Qingchun Wang, Yuwei Ma, Weixiang Shang, Jinxiao Bao  
+**Venue/category:** Chemical Engineering Science  
+**Date:** 2027-05-01  
+**DOI:** `10.1016/j.ces.2026.125906`  
 **Source(s):** Crossref  
 **Keyword score:** 7  
 **Matched:** crosslink  
 
 ---
 
-### 6. [Exogenous-crosslinker-free fabrication of high-performance ionogels via salt-induced nanoconfinement for wearable strain sensing](https://doi.org/10.1016/j.polymer.2026.131277)
+### 7. [Tailoring 3D-printed oil-loaded emulsion gels: Binary gum system for printability and genipin-crosslinked gelatin for stability](https://doi.org/10.1016/j.ijbiomac.2026.155723)
 
-**Authors:** Wentao Wang, Ningning Zheng, Yutong Tao, Chenchen Li, Ziyi Chen, Daqian Wang, Junjian Yu, Zihao Zheng, Wenyan Guo, Bingfeng Qian  
-**Venue/category:** Polymer  
-**Date:** 2027-02-01  
-**DOI:** `10.1016/j.polymer.2026.131277`  
-**Source(s):** Crossref  
-**Keyword score:** 7  
-**Matched:** crosslink  
-
----
-
-### 7. [A densely multi-crosslinked carboxymethyl chitosan/sodium alginate/citric acid-modified bentonite smart skin dressing with excellent UV-resistant and antioxidant properties](https://doi.org/10.1016/j.ijbiomac.2026.155635)
-
-**Authors:** Anqi Zhou, Shaoting Jin, Huihan Li, Qijun Zhang, Baofeng Lin, Bai Huang, Chuanhui Xu, Yen Wei, Lihua Fu  
+**Authors:** Huaiyue Sun, Xiaoyu Du, Cuiping Shi, Ye Zi, Ting Zhang, Jian Zhong  
 **Venue/category:** International Journal of Biological Macromolecules  
 **Date:** 2027-02-01  
-**DOI:** `10.1016/j.ijbiomac.2026.155635`  
+**DOI:** `10.1016/j.ijbiomac.2026.155723`  
 **Source(s):** Crossref  
 **Keyword score:** 7  
 **Matched:** crosslink  
 
 ---
 
-### 8. [Multifunctional polyurethane grouting reinforcement polymers integrating superior compressive strength and intrinsic flame retardancy via reactive polyhydroxy phosphamide macromolecule crosslinkers](https://doi.org/10.1016/j.eurpolymj.2026.115285)
+### 8. [Financing the Future of Care for Stretchable and Wearable Health Devices](https://doi.org/10.4018/979-8-2600-6011-7.ch008)
 
-**Authors:** Zhiqing Han, Dongxin Yan, Xinming Ye, Xiaolu Wu, Qianru Guo, Anhua Zhong, Shuo Huang, Jing Liu, Zhimao Li, Qingfeng Liang, Ye-Tang Pan, Jie Li et al.  
-**Venue/category:** European Polymer Journal  
-**Date:** 2027-01-01  
-**DOI:** `10.1016/j.eurpolymj.2026.115285`  
+**Authors:** Ravindra Kumar, Nikhil Sirohi, Kavita Singh  
+**Venue/category:** Advances in Computational Intelligence and Robotics  
+**Date:** 2027-01-08  
+**DOI:** `10.4018/979-8-2600-6011-7.ch008`  
 **Source(s):** Crossref  
 **Keyword score:** 7  
-**Matched:** crosslink  
+**Matched:** stretchable  
+
+**Abstract**
+
+Stretchable electronics is a unique and emerging field of electronics within the wider movement. Traditional wearables all involve some sort of rigid circuit board in a watch, ring or chest strap. They're helpful, but to a degree that remains outside of experiencing the body. Such devices, however, are not stretchable, so the researchers in the United States have developed a range of alternatives thin films, elastomeric substrates, serpentine metal interconnects, conductive polymers, liquid metals and soft hydrogels which change shape to bend, twist, and stretch like human skin. One of the key characteristics of epidermal electronics (also known as electronic skins) is that they sit comfortably without falling off for several days and have stable contact with tissue, while minimizing motion artifacts that can result from rigid sensors. The more contact the better, and high quality contacts is the building block of every clinical and business charge.
 
 ---
 
-### 9. [Fluorinated pyrrole-based hyper-cross-linked polymer for selective magnetic solid-phase extraction and HPLC-FLD determination of perfluoroalkyl carboxylic acids in environmental water samples](https://doi.org/10.1016/j.chroma.2026.467711)
+### 9. [Permeable and stretchable liquid metal fibers for environment-interactive multifunctional textile electronics](https://doi.org/10.1016/j.cej.2026.185083)
 
-**Authors:** Shanying Zong, Fang Song, Li Ma, Lijun He, Wenfen Zhang, Wenjie Zhao  
-**Venue/category:** Journal of Chromatography A  
+**Authors:** Xiulei Qi, Yu She, Jun Ju, Taotao Liang, Ruilong Ran, Yan Ma, Liqun Xu, Yan Qiao, Zhisong Lu  
+**Venue/category:** Chemical Engineering Journal  
 **Date:** 2027-01-01  
-**DOI:** `10.1016/j.chroma.2026.467711`  
-**Source(s):** Crossref  
-**Keyword score:** 7  
-**Matched:** cross-link  
-
----
-
-### 10. [Eggshell calcium crosslinked alginate microparticles with encapsulated Trichoderma harzianum: Characterization and impact on pepper fruit quality](https://doi.org/10.1016/j.ijbiomac.2026.155540)
-
-**Authors:** Marko Vinceković, Kristina Vlahoviček Kahlina, Karla Gašparić, Nataša Šijaković Vujičić, Lidija Svečnjak, Adrijana Novak, Anđela Pustak, Boris Lazarević, Sanja Fabek Uher  
-**Venue/category:** International Journal of Biological Macromolecules  
-**Date:** 2027-01-01  
-**DOI:** `10.1016/j.ijbiomac.2026.155540`  
-**Source(s):** Crossref  
-**Keyword score:** 7  
-**Matched:** crosslink  
-
----
-
-### 11. [A rewetting adhesive film with enhanced underwater durability enabled by synergistic dipole interactions, hydrogen bonding and covalent crosslinking](https://doi.org/10.1016/j.polymer.2026.131236)
-
-**Authors:** Wenhao Liu, Minghan He, Yun Huang, Long Jiang  
-**Venue/category:** Polymer  
-**Date:** 2027-01-01  
-**DOI:** `10.1016/j.polymer.2026.131236`  
-**Source(s):** Crossref  
-**Keyword score:** 7  
-**Matched:** crosslink  
-
----
-
-### 12. [CORRIGENDUM: A stretchable RF filter based on screen-printed Ag–Cu conductive films for deformable electronics (2026 Flex. Print. Electron. 11 035010)](https://doi.org/10.1088/2058-8585/aece14)
-
-**Authors:** Wendong Yang, Lingming Tong, Lei Wu, Chenmeng Wang, Jiaxing Wei  
-**Venue/category:** Flexible and Printed Electronics  
-**Date:** 2026-12-21  
-**DOI:** `10.1088/2058-8585/aece14`  
+**DOI:** `10.1016/j.cej.2026.185083`  
 **Source(s):** Crossref  
 **Keyword score:** 7  
 **Matched:** stretchable  
 
 ---
 
-### 13. [Room-temperature phosphorescence in boron-containing carbon dot composites: interfacial architecture and mechanistic attribution](https://www.semanticscholar.org/paper/99dd19786150b8adf01cd11b6961faefb67aabbc)
+### 10. [Dual ionic/hydrogen-bond crosslinked hydrogel electrolyte with lignosulfonate-mediated Zn2+ migration channels toward durable aqueous zinc-ion batteries](https://doi.org/10.1039/d6tc03633c)
 
-**Authors:** Lida Naji Farhan Rawashdeh, Maharshi Shukla, Nada Othman Kattab, Harith Jameel Mahdi Ismail, Arun Kumar, Lalita Chopra, Nitin Kumar Yadav, Ahmad Esmaeilpour  
-**Venue/category:** Results in Optics  
-**Date:** 2027-03-01  
-**DOI:** `10.1016/j.rio.2026.101254`  
-**Source(s):** Semantic Scholar  
-**Keyword score:** 6  
-**Matched:** thermally activated delayed fluorescence  
+**Authors:** Song Xu, Yuxuan Ma, Shengjun Shi, Mingyu Wang, Tao Zhang, Guanghui Liu, Jiehu Cui, Meng Wei, Yingchao Dong  
+**Venue/category:** Journal of Materials Chemistry C  
+**Date:** 2027-01-01  
+**DOI:** `10.1039/d6tc03633c`  
+**Source(s):** Crossref  
+**Keyword score:** 7  
+**Matched:** crosslink  
 
 **Abstract**
 
-Attributing persistent afterglow in boron-containing carbon-dot composites to enhanced triplet formation remains challenging when boron incorporation, host consolidation, and competing delayed-emission pathways are altered concurrently. This review critically compares 16 experimental studies to assess which observations support composite-enabled emission and which discriminate among underlying mechanisms. Host disruption and reconstitution support composite-dependent phosphorescence, but concurrent chemical and environmental changes prevent independent attribution to architectural triplet protection. In contrast, composition-dependent lifetimes and emission-derived singlet–triplet gaps do not independently quantify boron-enhanced intersystem crossing. Excitation-sensitive spectra and thermally contrasting delayed signals further show that phosphorescence and thermally activated delayed fluorescence can contribute unequally to apparent persistence. Accordingly, fitted lifetimes, visible afterglow duration, total photoluminescence yield, and channel-specific phosphorescence efficiency cannot be ranked interchangeably. An analytical demonstration of kinetic non-identifiability and a proposed mechanism-discrimination matrix integrate constituent identity, interfacial architecture, and coupled singlet–triplet kinetics with experimentally testable criteria for mechanistic attribution. The resulting design implications are conditional on excitation, conditioning history, and measurement window. More transferable guidance will require independently varied structural controls, channel-resolved quantum yields, and kinetic models tested against complementary observables and operational durability.
+Hydrogel electrolytes hold great promise for aqueous zinc-ion batteries (AZIBs), yet achieving simultaneous high mechanical robustness and efficient Zn2+ migration remains a critical challenge. Herein, a composite hydrogel electrolyte (GCS)...
 
 ---
 
-### 14. [Retraction: Unraveling the microstructural and optoelectronic properties of solution-processed Pr-doped SrSnO 3 perovskite oxide thin films](https://doi.org/10.1039/d6ra90187e)
+### 11. [Correction: Removal of methylene blue dye from aqueous solutions by adsorption onto new 1,3-dibromopropane crosslinked Schiff base chitosan/CoFe 2 O 4 /SiO 2 nanocomposite](https://doi.org/10.1039/d6ra90212j)
 
-**Authors:** Hamza Shaili, Elmehdi Salmani, Mustapha Beraich, M’hamed Taibi, Mustapha Rouchdi, Hamid Ez-Zahraouy, Najem Hassanain, Ahmed Mzerd  
+**Authors:** Afshin Saadat, Alireza Banaei, Mahtab Ghanifathi, Parinaz Pargol Ghasemi  
 **Venue/category:** RSC Advances  
 **Date:** 2027-01-01  
-**DOI:** `10.1039/d6ra90187e`  
+**DOI:** `10.1039/d6ra90212j`  
+**Source(s):** Crossref  
+**Keyword score:** 7  
+**Matched:** crosslink  
+
+**Abstract**
+
+Correction for ‘Removal of methylene blue dye from aqueous solutions by adsorption onto new 1,3-dibromopropane crosslinked Schiff base chitosan/CoFe 2 O 4 /SiO 2 nanocomposite’ by Afshin Saadat et al. , RSC Adv. , 2026, 16 , 57716–57729, https://doi.org/10.1039/D6RA08198C.
+
+---
+
+### 12. [Recent advances in flexible stretchable sensors for plant interfaces: working principles, sensing materials, and applications in health monitoring](https://doi.org/10.1631/bdm.2600191)
+
+**Authors:** Jing Wang, Shuyang Chen, Pan Li, Jun Zhang, Ke Liu, Ting Sun, Yue Sun, Jinpeng Cheng, Chunjiang Zhao, Yaling Wang  
+**Venue/category:** Bio-Design and Manufacturing  
+**Date:** 2026-12-22  
+**DOI:** `10.1631/bdm.2600191`  
+**Source(s):** Crossref  
+**Keyword score:** 7  
+**Matched:** stretchable  
+
+---
+
+### 13. [Solution-Processed Self-Patterned ZnO Memristors for Dual-Mode Resistive Switching](https://doi.org/10.1039/d6ma01618a)
+
+**Authors:** Yong-Wook Jeong, Seyeon Im, Hee-Sung Han, Tae Kyu An, Yong Jin Jeong  
+**Venue/category:** Materials Advances  
+**Date:** 2027-01-01  
+**DOI:** `10.1039/d6ma01618a`  
 **Source(s):** Crossref  
 **Keyword score:** 6  
 **Matched:** solution-processed  
 
 **Abstract**
 
-Retraction of ‘Unraveling the microstructural and optoelectronic properties of solution-processed Pr-doped SrSnO 3 perovskite oxide thin films’ by Hamza Shaili et al. , RSC Adv. , 2021, 11 , 37019–37028, https://doi.org/10.1039/d1ra06945d.
+To address the von Neumann bottleneck while simplifying device fabrication, solution-processed multifunctional memristors are highly desirable. Here, we report a photoresist-free, solution-processed Al/ZnO/Al memristor using a zinc acrylate (ZnA) precursor...
 
 ---
 
-### 15. [Polymer-Based Phase-Change Composites for Thermal Energy Storage: A Critical Review of Architecture, Structure–Property Trade-Offs, Durability and Data-Driven Design](https://doi.org/10.3390/eng7120740)
+### 14. [Ambient-air solution-processed Bi 2 S 3 nanorod-based memristors for neuromorphic applications](https://doi.org/10.1039/d6tc03384a)
 
-**Authors:** Asad A. Zaidi, Ahmed Younes, Sohaib Z. Khan  
-**Venue/category:** Eng  
-**Date:** 2026-12-21  
-**DOI:** `10.3390/eng7120740`  
+**Authors:** Jian Liu, Chuanfu Liu, Yi Wang, Juanjuan Qi, Xiaolong Zhou, Hongqiang Xie, Ke Wang  
+**Venue/category:** Journal of Materials Chemistry C  
+**Date:** 2027-01-01  
+**DOI:** `10.1039/d6tc03384a`  
 **Source(s):** Crossref  
-**Keyword score:** 5  
-**Matched:** crosslink  
+**Keyword score:** 6  
+**Matched:** solution-processed  
 
 **Abstract**
 
-Organic phase-change materials (PCMs) store latent heat but leak above their melting point and conduct heat poorly. Polymers address leakage as matrices, capsule shells, crosslinked networks or phase-change segments. This critical review classifies polymer-based PCM composites by containment mechanism. It compares them on stated normalization bases and test protocols, using primary data wherever possible. Three points are firmly established: the containing phase sets latent heat, conductivity and leakage together; non-polar hosts can approach ideal dilution, whereas polar scaffolds, gelators and heavier crosslinking reduce crystallinity; and conductivity gains require connected or aligned networks, and depend on direction and phase state. Long-term behaviour remains largely unexplored: six of the seven compared cycling tests stopped at 50–500 cycles, against 3650–9125 cycles for 10–25 years of daily use, and none re-measured conductivity after ageing. In the most transparent machine-learning study, surrogates did not beat a one-variable regression, and device-level and life-cycle evidence specific to polymer composites is scarce. In three Saudi cities, summer night-time minima mostly stay at or above 25 °C, so envelope PCMs melting near 25–27 °C are unlikely to regenerate passively. We propose a minimum reporting set and priorities for long-term ageing, validated models and outdoor testing.
-
----
-
-### 16. [Polymer binders for silicon-based anodes in lithium-ion batteries: interfacial mechanisms, structural design and multifunctional strategies](https://doi.org/10.3389/fchem.2026.2052227)
-
-**Authors:** Xuri Wu, Wenwen Zhang, Yi Wang, Yi Li, Fuqi Li, Fengqiu Chen  
-**Venue/category:** Frontiers in Chemistry  
-**Date:** 2026-12-21  
-**DOI:** `10.3389/fchem.2026.2052227`  
-**Source(s):** Crossref  
-**Keyword score:** 5  
-**Matched:** crosslink  
-
-**Abstract**
-
-Silicon-based anodes are regarded as highly promising candidate anodes for next-generation lithium-ion batteries owing to their ultra-high theoretical specific capacity, low operating potential, abundant natural reserves, and favorable environmental compatibility. Nevertheless, their practical implementation is severely restricted by drastic volume variation during lithium insertion/extraction, low intrinsic electronic conductivity, unstable solid electrolyte interphase (SEI) films, particle pulverization, and progressive loss of electrical contact. Polymer binders play a critical role in preserving electrode integrity by providing interparticle cohesion, current collector adhesion, stress dissipation, and interfacial stabilization. This review summarizes the lithiation and delithiation via Li–Si alloying, major degradation pathways, and representative optimization strategies of silicon-based anodes, with a focus on the bonding mechanism and structural design of polymer binders. Interfacial interactions including van der Waals forces, hydrogen bonds, ionic bonds, covalent bonds, and mechanical interlocking are analyzed from the perspective of electrode stability. Traditional, synthetic, natural, and multifunctional binders are systematically reviewed, alongside molecular engineering strategies such as copolymerization, grafting, crosslinking, interpenetrating networks, and supramolecular assembly. Special attention is paid to self-healing, ion-conductive, electron-conductive, and interface-adaptive binder systems that can accommodate silicon volume expansion while maintaining continuous transport pathways. Comprehensive analysis demonstrates that the rational design of high-efficiency binders requires a balance among interfacial adhesion, mechanical strength, elasticity, stress relaxation, electrical conductivity, and electrolyte compatibility. These insights lay a foundation for the rational development of durable, multifunctional polymer binders for high-performance silicon-based anodes.
-
----
-
-### 17. [High‐Efficiency Antibacterial Food Packaging Film Prepared From Chitosan/ Ag ‐ MOFs Incorporated Into Dual Cross‐Linked PVA /Starch](https://doi.org/10.1002/pen.71082)
-
-**Authors:** Chang Yan, Zirui Yang, Xiaoyu Zhang, Qianzhong Qing, Di Shan, Xiaojuan Zhang, Jiarui Zhao, Changqing Fang  
-**Venue/category:** Polymer Engineering & Science  
-**Date:** 2026-12-21  
-**DOI:** `10.1002/pen.71082`  
-**Source(s):** Crossref  
-**Keyword score:** 5  
-**Matched:** crosslink  
-
-**Abstract**
-
-ABSTRACT Polyvinyl alcohol (PVA)/starch‐based films are attractive for food packaging but are constrained by poor mechanical properties and rapid release of antibacterial agents, which compromise the safety and long term efficacy. To address these issues, a composite film via dual physical chemical cross‐linking using citric acid (CA) and nano‐SiO 2 , combined with a synergistic antibacterial system of chitosan (CS) and silver‐based metal organic frameworks (Ag‐MOFs) was developed. The film was prepared by solution casting with optimized component ratios. Results showed that at a PVA/starch mass ratio of 3:1 with glycerol plasticization, elongation at break increased from 18.2% to 182.5%. Dual cross‐linking at an optimal CA/nano‐SiO 2 ratio of 3:1 further enhanced swelling resistance (310%), tensile strength (13.56 MPa), and elongation (280.3%). Incorporating 30 wt% CS raised tensile strength to 38.56 MPa and gave antibacterial efficiencies of 99.3% against E. coli and 96.7% against S. aureus . The addition of only 1 wt% Ag‐MOFs achieved 100% inhibition against E. coli and > 99% against S. aureus , while 3 wt% gave > 99.9% against S. aureus . The crosslinked network enabled controlled release of antibacterial agents, ensuring sustained activity. This work provides a promising strategy for high performance, active food packaging materials with balanced mechanical robustness and long term antimicrobial durability.
-
----
-
-### 18. [High-temperature resistant coatings based on hydrosilylation-mediated interpenetrating polymer networks of vinyl- and hydroxy-terminated polydimethylsiloxane](https://doi.org/10.21203/rs.3.rs-12025470/v1)
-
-**Authors:** Ajay Yadav, Neeraj Kumar Mishra, Dibyendu S. Bag, Jeetendra Kumar Banshiwal, Vinay Kumar Maurya, Ajit Shankar Singh  
-**Date:** 2026-12-21  
-**DOI:** `10.21203/rs.3.rs-12025470/v1`  
-**Source(s):** Crossref  
-**Keyword score:** 5  
-**Matched:** cross-link  
-
-**Abstract**
-
-Abstract In current context, coating formulations based on true Interpenetrating Polymer Networks (IPNs) have been prepared and also studied the developed coatings. The coating formulation of vinyl-terminated polydimethylsiloxane (Vi-PDMS) and hydroxy-terminated polydimethylsiloxane (HO-PDMS) has been prepared via organo-platinum catalyzed hydrosilylation reaction between Vi-PDMS and hydride-terminated polydimethylsiloxane (H-PDMS) and condensation reaction between titanium isopropoxide and HO-PDMS. A comprehensive characterization using spectroscopic, thermal and rheological techniques confirmed formation of IPNs. An arithmetic loading of HO-PDMS from 10 to 40 wt.% into Sylgard formed IPN-10 to IPN-40 IPNs, respectively which further used as coating matrix. All coating formulations exhibit high thermal stability (> 300°C), high char yield (> 40 wt.%) and self-extinguishing behaviour (LOI > 34). Thermal conductivity reached to 0.19 and 0.61 W m⁻¹ K⁻¹ for IPN-10 and IPN-20, respectively, from 0.05 W m⁻¹ K⁻¹ for Syl-Neat formulation. IPN-20 showed the highest predicted cross-linking density of 1696 mol m⁻³, whereas IPN-30 showed the maximum storage modulus of 5.48 MPa. IPN-10 coating show Pull-off adhesion strength peak at 21 PSI, while surface hardness improved from 6B for Syl-Neat to B for IPN-20 coating. Sand abrasion resistance of surpassed 100 L for coating of IPN-40, while scratch resistance gradually increased from 500 g for Syl-Neat to 1400 g for coating of IPN-40. All IPNs formulations demonstrated outstanding resistance to accelerated weathering tests and qualified the impact test without any evident cracking or delamination. Thus, finding highlight the potential of high temperature resistant coatings based on silicone-containing IPNs systems.
+A facile ambient-air spin-coating method for growing high-density, preferentially oriented Bi 2 S 3 nanorods.
 
 ---
