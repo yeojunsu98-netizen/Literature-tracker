@@ -1,22 +1,23 @@
 {
-  "run_day": "2026-12-23",
-  "report_path": "reports/2026-12-23.md",
-  "csv_path": "reports/2026-12-23.csv",
-  "new_candidate_count": 41,
-  "fetched_count": 107,
+  "run_day": "2026-12-24",
+  "report_path": "reports/2026-12-24.md",
+  "csv_path": "reports/2026-12-24.csv",
+  "new_candidate_count": 27,
+  "fetched_count": 97,
   "lookback_hours": 40,
   "source_query_counts": {
     "Semantic Scholar": 3,
     "Crossref": 12,
-    "arXiv": 12
+    "arXiv": 10
   },
   "source_record_counts": {
-    "Semantic Scholar": 5,
-    "Crossref": 102,
+    "Semantic Scholar": 6,
+    "Crossref": 91,
     "arXiv": 0
   },
   "source_errors": {
-    "Semantic Scholar": "Semantic Scholar query 'blue TADF OLED' failed: Request failed after retries: https://api.semanticscholar.org/graph/v1/paper/search/bulk: HTTP 429 rate limit from https://api.semanticscholar.org/graph/v1/paper/search/bulk?query=blue+TADF+OLED&fields=title%2Cabstract%2Cyear%2Cvenue%2Cauthors%2Curl%2CpublicationDate%2CexternalIds&sort=publicationDate%3Adesc"
+    "Semantic Scholar": "Semantic Scholar query 'blue TADF OLED' failed: Request failed after retries: https://api.semanticscholar.org/graph/v1/paper/search/bulk: HTTP 429 rate limit from https://api.semanticscholar.org/graph/v1/paper/search/bulk?query=blue+TADF+OLED&fields=title%2Cabstract%2Cyear%2Cvenue%2Cauthors%2Curl%2CpublicationDate%2CexternalIds&sort=publicationDate%3Adesc",
+    "arXiv": "arXiv query 'crosslinked emissive layer OLED' failed: 429 Client Error: Unknown Error for url: https://export.arxiv.org/api/query?search_query=all%3A%22crosslinked+emissive+layer+OLED%22&start=0&max_results=100&sortBy=submittedDate&sortOrder=descending"
   },
   "health_degraded": true,
   "kept_count": 6,
