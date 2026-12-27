@@ -1,228 +1,108 @@
-# OLED / TADF Daily Literature Tracker — 2026-12-26
+# OLED / TADF Daily Literature Tracker — 2026-12-27
 
-- **New candidate records across sources:** 320
-- **Papers passing keyword filter:** 18
+- **New candidate records across sources:** 298
+- **Papers passing keyword filter:** 8
 - **Sources:** Semantic Scholar, Crossref, arXiv
 - **Cost:** $0 (no paid API / no LLM)
 
 ## New papers
 
-### 1. [Achieving ultrahigh color purity and high efficiency in deep‐blue multi‐resonance thermally activated delayed fluorescence emitters via methyl engineering](https://doi.org/10.1002/flm2.70160)
+### 1. [γ-Crosslinked stearic acid nanocoatings on porous vaterite for delayed release of a model compound](https://doi.org/10.1016/j.apsusc.2026.169376)
 
-**Authors:** Shan Huang, Yu Yan, Hongbo Shao, Chao Dan, Zhaoying Wang, Runda Guo, Jun Yeob Lee, Lei Wang  
-**Venue/category:** FlexMat  
-**Date:** 2026-12-26  
-**DOI:** `10.1002/flm2.70160`  
+**Authors:** Helena Biljanić, Darija Domazet Jurašin, Marija Mirosavljević, Damir Kralj, Katarina Marušić  
+**Venue/category:** Applied Surface Science  
+**Date:** 2027-04-01  
+**DOI:** `10.1016/j.apsusc.2026.169376`  
 **Source(s):** Crossref  
-**Keyword score:** 17  
-**Matched:** thermally activated delayed fluorescence, oled, blue oled  
+**Keyword score:** 7  
+**Matched:** crosslink  
+
+---
+
+### 2. [A physical cross-linking strategy for high-performance two-component polymer separators](https://doi.org/10.1016/j.memsci.2026.126548)
+
+**Authors:** Yanqing Song, Junyan Tang, Wenhao Pan, Pengbo Yan, Jiming Huang, Mi Tang, Zhengbang Wang  
+**Venue/category:** Journal of Membrane Science  
+**Date:** 2027-03-01  
+**DOI:** `10.1016/j.memsci.2026.126548`  
+**Source(s):** Crossref  
+**Keyword score:** 7  
+**Matched:** cross-link  
+
+---
+
+### 3. [Ultrastretchable, antiswelling, and self-adhesive hydrophobic ionogels for amphibious strain sensing and pipeline leak detection](https://doi.org/10.1016/j.polymer.2026.131300)
+
+**Authors:** Yilin Liu, Xuejia Nie, Jiansheng Ni, Ying Gao, Zhaoqiang Wu  
+**Venue/category:** Polymer  
+**Date:** 2027-02-01  
+**DOI:** `10.1016/j.polymer.2026.131300`  
+**Source(s):** Crossref  
+**Keyword score:** 7  
+**Matched:** stretchable  
+
+---
+
+### 4. [Mechanically robust and reprocessable solid-solid phase change materials enabled by dynamic crosslinking networks with polydimethylsiloxane as the multifunctional crosslinker](https://doi.org/10.1016/j.polymer.2026.131285)
+
+**Authors:** Shuoguo Zhang, Jiaqiang Hu, Chun Wang, Chenhai Cui, Zifeng Xu, Hanyu Zhang, Junping Zheng  
+**Venue/category:** Polymer  
+**Date:** 2027-02-01  
+**DOI:** `10.1016/j.polymer.2026.131285`  
+**Source(s):** Crossref  
+**Keyword score:** 7  
+**Matched:** crosslink  
+
+---
+
+### 5. [Acylals as latent anhydride crosslinkers for post-synthetic modification of network properties](https://doi.org/10.1016/j.polymer.2026.131319)
+
+**Authors:** Sumire Hayakawa, Yasuhiro Kohsaka  
+**Venue/category:** Polymer  
+**Date:** 2027-02-01  
+**DOI:** `10.1016/j.polymer.2026.131319`  
+**Source(s):** Crossref  
+**Keyword score:** 7  
+**Matched:** crosslink  
+
+---
+
+### 6. [Engineering triple-crosslinked cellulose-reinforced conductive hydrogels with synergistic temperature-responsive ion transport pathways for dual-mode sensing and early fire warning](https://doi.org/10.1016/j.indcrop.2026.125089)
+
+**Authors:** Zhengwang Du, Jiawei Wu, Yinan Li, Jing Li, Peiyuan Zhang, Fengqing Zhi, Hui Wu, Jianguo Li, Lihui Chen, Yonghao Ni, Xiaxing Zhou  
+**Venue/category:** Industrial Crops and Products  
+**Date:** 2027-01-01  
+**DOI:** `10.1016/j.indcrop.2026.125089`  
+**Source(s):** Crossref  
+**Keyword score:** 7  
+**Matched:** crosslink  
+
+---
+
+### 7. [Asynchronous crosslinking-induced nano-interpenetrating polymer networks for enhanced mechanical properties of bismaleimide/carbon fiber composites](https://doi.org/10.1016/j.polymer.2026.131141)
+
+**Authors:** Shugeng Wu, Fei Chen, Lei Wang, Shuai Li, Mei Liang, Shengtai Zhou, Zhengguang Heng, Huawei Zou  
+**Venue/category:** Polymer  
+**Date:** 2027-01-01  
+**DOI:** `10.1016/j.polymer.2026.131141`  
+**Source(s):** Crossref  
+**Keyword score:** 7  
+**Matched:** crosslink  
+
+---
+
+### 8. [Preparation and Preliminary Physicochemical Characterization of Freeze-Dried Lemongrass Essential Oil-Loaded Chitosan–Gum Arabic Microparticles](https://doi.org/10.6000/1929-5995.2026.15.19)
+
+**Authors:** Hanis Athirah Hassan, Hannan Hamimi Hasmadi, Siti Hana Nasir, Mohamad Faizul Yahya, Dzulqarnain Khadmudin, Faiz Hafeez Azhar  
+**Venue/category:** Journal of Research Updates in Polymer Science  
+**Date:** 2026-12-27  
+**DOI:** `10.6000/1929-5995.2026.15.19`  
+**Source(s):** Crossref  
+**Keyword score:** 5  
+**Matched:** crosslink  
 
 **Abstract**
 
-Abstract Deep‐blue multi‐resonance thermally activated delayed fluorescence emitters with color purity beyond the stringent Broadcast Service Television 2020 (BT.2020) standard are highly desirable for next‐generation displays with expanded color gamut. Herein, we demonstrate a methyl‐engineering strategy in which methyl groups are introduced onto both the multi‐resonance framework and the peripheral donor unit. The resulting noncovalent interactions effectively rigidify the molecular skeleton and suppress detrimental intermolecular packing, thereby enhancing spectral purity. As a result, the proof‐of‐concept emitter, MeDABNA‐DMP‐PXZ , exhibits ultrapure deep‐blue emission centered at 439 nm with an exceptionally narrow full width at half maximum of only 17 nm. The corresponding organic light‐emitting diode (OLED) device exhibits a maximum external quantum efficiency (EQE max ) of 26.8%, a chromaticity efficiency of 308 cd/A, and Commission Internationale de l’Éclairage (CIE) coordinates of (0.150, 0.039). Notably, this EQE ranks among the highest reported for OLEDs with CIE y values below 0.04. Furthermore, the device represents one of the few non‐violet deep‐blue OLEDs capable of surpassing the stringent BT.2020 blue specification. These results highlight methyl engineering as an effective strategy for advancing OLEDs toward broader color‐gamut display technologies.
-
----
-
-### 2. [Theoretical design of red circularly polarized thermally activated delayed fluorescence emitters via chiral perturbation: insights into solid-state packing and excited-state dynamics](https://doi.org/10.1016/j.saa.2026.129318)
-
-**Authors:** Wenjing Xi, Congzhou Jiang, Huanling Liu, Yan Wang, Xiuneng Song, Yuanyuan Xu, Jianzhong Fan  
-**Venue/category:** Spectrochimica Acta Part A: Molecular and Biomolecular Spectroscopy  
-**Date:** 2027-04-01  
-**DOI:** `10.1016/j.saa.2026.129318`  
-**Source(s):** Crossref  
-**Keyword score:** 9  
-**Matched:** thermally activated delayed fluorescence  
-
----
-
-### 3. [Yellow thermally activated delayed fluorescence material exhibiting aggregation-induced and solid-state emission](https://doi.org/10.1016/j.orgel.2026.107518)
-
-**Authors:** Sagar Nanaware, An-Tsung Hsi, Qing-Ming Yan, Basheer Aazaad, Angappan Mano Priya, Pratima Yadav, Dian Luo, Shun-Wei Liu, Atul Chaskar  
-**Venue/category:** Organic Electronics  
-**Date:** 2027-02-01  
-**DOI:** `10.1016/j.orgel.2026.107518`  
-**Source(s):** Crossref  
-**Keyword score:** 9  
-**Matched:** thermally activated delayed fluorescence  
-
----
-
-### 4. [Dual-crosslinked conductive microneedle interface for motion-artifact-resistant lactate/pH sensing and piezoresistive biomonitoring](https://doi.org/10.1016/j.talanta.2026.131112)
-
-**Authors:** Chengcheng Si, Ming Teng, Ying Liu, Huangwei Jiang, Tong Feng, Zhilong Qiao, Xiaomin Luo, Peng Zhang  
-**Venue/category:** Talanta  
-**Date:** 2027-05-01  
-**DOI:** `10.1016/j.talanta.2026.131112`  
-**Source(s):** Crossref  
-**Keyword score:** 7  
-**Matched:** crosslink  
-
----
-
-### 5. [Transport properties and thermo-mechanical stability of crosslinked sulfonated polystyrene-based proton exchange membranes: A molecular dynamics study](https://doi.org/10.1016/j.ceja.2026.101616)
-
-**Authors:** Melika Mansouri Birakani, Atieh Sadat Sadat Kachooei, Amirhossein Farahi, MohammadAmin Sanaei Safa, Soosan Rowshanzamir  
-**Venue/category:** Chemical Engineering Journal Advances  
-**Date:** 2027-03-01  
-**DOI:** `10.1016/j.ceja.2026.101616`  
-**Source(s):** Crossref  
-**Keyword score:** 7  
-**Matched:** crosslink  
-
----
-
-### 6. [Tetraethylene glycol dimethyl ether–regulated steric hindrance in 3D photo–crosslinked polymer solid electrolytes for efficient ion transport](https://doi.org/10.1016/j.cclet.2026.113503)
-
-**Authors:** Xian Zhang, Fupeng Li, Song Chen, Yuyang Hu, Minjie Hou, Mingcan Lin, Yingjie Zhou, Shan Liu, Bin Yang, Feng Liang  
-**Venue/category:** Chinese Chemical Letters  
-**Date:** 2027-03-01  
-**DOI:** `10.1016/j.cclet.2026.113503`  
-**Source(s):** Crossref  
-**Keyword score:** 7  
-**Matched:** crosslink  
-
----
-
-### 7. [Rheological properties and aging resistance mechanism of dynamic disulfide crosslinked SBS Vitrimer modified asphalt](https://doi.org/10.1016/j.clema.2026.100437)
-
-**Authors:** Guowei Hu, Ruiqi Chen, Zhifei Tan, Xueliang Jiang, Zhen Leng  
-**Venue/category:** Cleaner Materials  
-**Date:** 2027-03-01  
-**DOI:** `10.1016/j.clema.2026.100437`  
-**Source(s):** Crossref  
-**Keyword score:** 7  
-**Matched:** crosslink  
-
----
-
-### 8. [Modulating in vitro drug release of silicone gels crosslinked by branched hydrosiloxane via independent modification with two hydroxyl-functional macromolecules](https://doi.org/10.1016/j.polymer.2026.131259)
-
-**Authors:** Jiyong Wu, Na Li, Shuyan Yan, Runkai Wang, Yuanyuan Tu  
-**Venue/category:** Polymer  
-**Date:** 2027-02-01  
-**DOI:** `10.1016/j.polymer.2026.131259`  
-**Source(s):** Crossref  
-**Keyword score:** 7  
-**Matched:** crosslink  
-
----
-
-### 9. [Crosslinked alginate–bituminous clay–beneficiated coquina hydrogel pellets for dyes adsorption: Interfacial properties, statistical-physics modeling, and batch scale-up assessment](https://doi.org/10.1016/j.surfin.2026.111739)
-
-**Authors:** Ali El-Rayyes, Ahmed M. Salah, Yasser F. Salama, Mohamed A. Ali, Eman Fayad, Fahmy Gad Elsaid, Moaaz K. Seliem, Fatma M. Mohamed  
-**Venue/category:** Surfaces and Interfaces  
-**Date:** 2027-02-01  
-**DOI:** `10.1016/j.surfin.2026.111739`  
-**Source(s):** Crossref  
-**Keyword score:** 7  
-**Matched:** crosslink  
-
----
-
-### 10. [Self-curing and self-toughening bioinks based on ionic/click crosslinked alginate/gelatin double network hydrogels](https://doi.org/10.1016/j.mtchem.2026.104235)
-
-**Authors:** Amirreza Ahmadiasl, Fatemeh Bagheri, Majid Halvaei, Mohammad Hossein Ghanian  
-**Venue/category:** Materials Today Chemistry  
-**Date:** 2027-01-01  
-**DOI:** `10.1016/j.mtchem.2026.104235`  
-**Source(s):** Crossref  
-**Keyword score:** 7  
-**Matched:** crosslink  
-
----
-
-### 11. [Porphyrin crosslinked single-chain polymer nanoparticles for photodynamic therapy](https://doi.org/10.1016/j.polymer.2026.131235)
-
-**Authors:** Zehra Demir, Esma Samuk, Binnur Aydogan Temel, Gokhan Temel, Dilek Ozturk Civelek, Demet Karaca Balta  
-**Venue/category:** Polymer  
-**Date:** 2027-01-01  
-**DOI:** `10.1016/j.polymer.2026.131235`  
-**Source(s):** Crossref  
-**Keyword score:** 7  
-**Matched:** crosslink  
-
----
-
-### 12. [PEG-diamine crosslinked nanogel networks in nafion membranes for stable proton transport](https://doi.org/10.1016/j.eurpolymj.2026.115253)
-
-**Authors:** Alba Gonda, Justine Elgoyhen, Ana Trajcheva, Lourdes Irusta, Alba Gonzalez, Dolores Martín, Amaia Agirre, Radmila Tomovska  
-**Venue/category:** European Polymer Journal  
-**Date:** 2027-01-01  
-**DOI:** `10.1016/j.eurpolymj.2026.115253`  
-**Source(s):** Crossref  
-**Keyword score:** 7  
-**Matched:** crosslink  
-
----
-
-### 13. [MXene-based Ionogel with a dual hydrogen-bond crosslinked network for bifunctional temperature and strain sensing](https://doi.org/10.1016/j.microc.2026.120599)
-
-**Authors:** Zixing Che, Zemao Xiao, Shuhui Huo, Xinmiao Wang, YunQi Fan, Tong Zhang, Hui Deng, Wenwen Kong, Long Chen  
-**Venue/category:** Microchemical Journal  
-**Date:** 2027-01-01  
-**DOI:** `10.1016/j.microc.2026.120599`  
-**Source(s):** Crossref  
-**Keyword score:** 7  
-**Matched:** crosslink  
-
----
-
-### 14. [Micro-crosslinked zwitterionic polymer for enhancing the ultra-high temperature sedimentation stability of oil well cement slurry](https://doi.org/10.1016/j.conbuildmat.2026.149214)
-
-**Authors:** Xuejie Li, Zhigang Peng, Qian Feng, Yong Zheng, Lintao Guo, Wenhui Wang, Xiaofeng Zhang, Cong Hou  
-**Venue/category:** Construction and Building Materials  
-**Date:** 2027-01-01  
-**DOI:** `10.1016/j.conbuildmat.2026.149214`  
-**Source(s):** Crossref  
-**Keyword score:** 7  
-**Matched:** crosslink  
-
----
-
-### 15. [Hull-less barley β-glucans with distinct molecular-weight characteristics: Association with glutelin and application of crosslinked particles in composite steamed bread](https://doi.org/10.1016/j.fochx.2026.105033)
-
-**Authors:** Ziyuan Guo, Xin Wang, Jiachen Yang, Luyu Fan, Xiang Li, Li Mei, Xiaomeng Wu, Qun Shen, Xiaosong Hu, Xiaoqing Deng  
-**Venue/category:** Food Chemistry: X  
-**Date:** 2027-01-01  
-**DOI:** `10.1016/j.fochx.2026.105033`  
-**Source(s):** Crossref  
-**Keyword score:** 7  
-**Matched:** crosslink  
-
----
-
-### 16. [Ester-crosslinked pH-responsive carboxymethyl chitosan/oxidized gellan gum encapsulating thyme essential oil nanoemulsion for strawberry double-layer coatings](https://doi.org/10.1016/j.ijbiomac.2026.155622)
-
-**Authors:** Chunjun Chen, Yucong Feng, Yibing Ding, Xiulian Li, Chanchan Sun, Fengjun Guo, Xiangquan Zeng, Hansheng Gong, Xinguang Fan  
-**Venue/category:** International Journal of Biological Macromolecules  
-**Date:** 2027-01-01  
-**DOI:** `10.1016/j.ijbiomac.2026.155622`  
-**Source(s):** Crossref  
-**Keyword score:** 7  
-**Matched:** crosslink  
-
----
-
-### 17. [An MMP-responsive antimicrobial peptide–crosslinked silk fibroin hydrogel incorporating SalB–Met–Ce coordination nanoparticles for infected diabetic foot ulcer repair](https://doi.org/10.1016/j.cej.2026.184730)
-
-**Authors:** Ting-Jiang Gan, Biao Cao, Xue-Yu Huang, Xi-Kun Ma, Heng Gong, Ya-Xing Li, Cheng Zheng, Ye Wu, Hui Zhang  
-**Venue/category:** Chemical Engineering Journal  
-**Date:** 2027-01-01  
-**DOI:** `10.1016/j.cej.2026.184730`  
-**Source(s):** Crossref  
-**Keyword score:** 7  
-**Matched:** crosslink  
-
----
-
-### 18. [Atomic-level construction of metal oxide films via surfactant-mediated high-humidity drying for high-performance all-solution-processed thin-film transistors](https://doi.org/10.1016/j.jmst.2026.12.004)
-
-**Authors:** Jiahui Ma, Siqing Yuan, Jiting Liu, Guangji Wang, Jingwei Zhang, Yihuan Wang, Zetong Li, Dewen Zhao, Jie Cheng, Zhimin Chai  
-**Venue/category:** Journal of Materials Science & Technology  
-**Date:** 2027-08-01  
-**DOI:** `10.1016/j.jmst.2026.12.004`  
-**Source(s):** Crossref  
-**Keyword score:** 6  
-**Matched:** solution-processed  
+Lemongrass (Cymbopogon citratus) essential oil (LEO) possesses mosquito-repellent properties, but its volatility limits its incorporation into functional textile materials. This study aimed to prepare and preliminarily characterize freeze-dried lemongrass essential oil microparticles (FDLEOM) using a chitosan–gum arabic biopolymer matrix with sodium tripolyphosphate (STPP) as an ionic crosslinking agent. Emulsions containing two nominal LEO loadings (2.5 and 5.0 g) were pre-frozen at −80 °C for 24 h and subsequently freeze-dried for 48 h. Physicochemical characterization was performed using optical microscopy (OM), field-emission scanning electron microscopy (FESEM), Fourier-transform infrared spectroscopy (FTIR) and differential scanning calorimetry (DSC). OM revealed predominantly spherical droplets with mean diameters of 30.72 ± 6.04 µm and 35.19 ± 12.10 µm for LEOM-2.5 and LEOM-5, respectively. FESEM revealed heterogeneous biopolymer matrices containing surface particulates with mean diameters of 6.69 ± 0.86 µm and 6.41 ± 0.80 µm for FDLEOM-2.5 and FDLEOM-5, respectively. These measurements represent different morphological features and are not directly comparable. FTIR revealed characteristic functional groups associated with the formulation components, while DSC revealed broad endothermic events at approximately 70 °C. Overall, the findings demonstrate the feasibility of preparing solid microparticulate formulations through freeze-drying, providing a preliminary basis for future investigations into essential oil retention, storage stability and functional mosquito-repellent textile applications.
 
 ---
