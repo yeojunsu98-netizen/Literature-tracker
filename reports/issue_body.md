@@ -1,173 +1,119 @@
-# OLED / TADF Daily Literature Tracker — 2026-12-29
+# OLED / TADF Daily Literature Tracker — 2026-12-30
 
-- **New candidate records across sources:** 264
-- **Papers passing keyword filter:** 12
+- **New candidate records across sources:** 208
+- **Papers passing keyword filter:** 8
 - **Sources:** Semantic Scholar, Crossref, arXiv
 - **Cost:** $0 (no paid API / no LLM)
 
 ## New papers
 
-### 1. [Temperature-triggered release of supported platinum catalyst for the hydrosilylation of vinyl(poly)siloxanes: Fabrication of thermally controllable crosslinked silicone materials](https://doi.org/10.1016/j.jcat.2026.117371)
+### 1. [Programmable chronotherapeutic oral tablets enabled by 3D printing of surface‐eroding photocrosslinkable polyanhydrides: Differential carbamazepine release for epilepsy seizure treatment](https://doi.org/10.1002/bmm2.70163)
 
-**Authors:** Lin Shi, Jun-Han Ma, Hong-Jie Chen, Xing-Yue Shi, Fei Ye, Li Li, Zheng Xu, Wen-Kang Li, Li-Wen Xu  
-**Venue/category:** Journal of Catalysis  
-**Date:** 2027-03-01  
-**DOI:** `10.1016/j.jcat.2026.117371`  
+**Authors:** Hamzeh Ghaempanah, Armin Geraili, Kibret Mequanint  
+**Venue/category:** BMEMat  
+**Date:** 2026-12-30  
+**DOI:** `10.1002/bmm2.70163`  
 **Source(s):** Crossref  
-**Keyword score:** 7  
-**Matched:** crosslink  
-
----
-
-### 2. [Soft-hard copolymer strategy for stretchable electret P2VN-based transistor photo-memory devices](https://doi.org/10.1016/j.jtice.2026.106840)
-
-**Authors:** Hai-Khue Bui, Livy Laysandra, Dinda Bazliah, Fan-Yen Lin, Yu-Cheng Li, Yang-Yen Yu, Yu-Cheng Chiu  
-**Venue/category:** Journal of the Taiwan Institute of Chemical Engineers  
-**Date:** 2027-02-01  
-**DOI:** `10.1016/j.jtice.2026.106840`  
-**Source(s):** Crossref  
-**Keyword score:** 7  
-**Matched:** stretchable  
-
----
-
-### 3. [Stretchable, Self-Healing, and Skin-Adhesive Multifunctional Hydrogel for Controlled Transdermal Celecoxib Delivery and Faster Wound Healing](https://doi.org/10.1039/d6tb01125j)
-
-**Authors:** Samaneh Khodami, Serife Dagdelen, Asghar Eskandarinia, Jan Romanski, Marcin Karbarz, Zbigniew Jan Stojek  
-**Venue/category:** Journal of Materials Chemistry B  
-**Date:** 2027-01-01  
-**DOI:** `10.1039/d6tb01125j`  
-**Source(s):** Crossref  
-**Keyword score:** 7  
-**Matched:** stretchable  
+**Keyword score:** 17  
+**Matched:** crosslink, photocrosslink  
 
 **Abstract**
 
-Advanced tunable hydrogel networks can mimic skin properties, making them attractive for tissue engineering and wound treatment. However, their typically weak toughness, inadequate skin adhesion, and poorly regulated medication release...
+Abstract Circadian‐rhythm–linked diseases require drug delivery strategies that control not only dose but also the timing of drug exposure. Epilepsy exemplifies this challenge, as many patients exhibit seizure susceptibility that follows predictable, patient‐specific daily patterns. Herein, we present a platform for personalized chronotherapy based on masked stereolithography (MSLA) 3D printing of photocrosslinkable, surface‐eroding polyanhydride (PAH) tablets with programmable drug‐release profiles. We developed and optimized printable thiol–ene PAH resin formulations that enable cost‐effective and scalable MSLA fabrication while preserving surface‐erosion–dominated degradation and erosion‐controlled drug release. Using carbamazepine as a first‐line prescribed antiepileptic drug, we demonstrated that printed tablets exhibited surface‐erosion kinetics and that both mass loss and drug release were quantitatively described by established erosion‐based kinetic models. By leveraging modular tablet architectures, drug‐release programs are encoded directly into tablet geometry. Printed tablets generated constant, single‐peak, or dual‐peak carbamazepine release profiles over a 24‐h dosing window by precisely controlling the exposed surface area during erosion. These programmable release patterns matched clinically relevant seizure‐frequency rhythms associated with different focal epilepsy subtypes. Container‐based and core–shell designs further enable independent tuning of release rate, duration, and drug loading at clinically relevant concentrations. This work integrates biomaterials chemistry, photopolymerization, and precision additive manufacturing to establish a generalizable framework for programmable oral drug delivery. By moving beyond reliance on a single formulation for all patients, this strategy enables the fabrication of dosage forms with release profiles tailored to individual therapeutic needs.
 
 ---
 
-### 4. [Regulating disulfide bonds by cysteine to design transglutaminase-crosslinked rice–pea protein gels for dysphagia diets](https://doi.org/10.1016/j.fbio.2026.110853)
+### 2. [Substituent-dependent excited-state characteristics of pyreno[4,5-d]imidazole emitters for blue OLEDs](https://doi.org/10.1016/j.dyepig.2026.114497)
 
-**Authors:** Jinwang Dong, Wenjun Huang, Lei Zhou, Jun Chen, Taotao Dai, Wei Liu, Junzhen Zhong  
-**Venue/category:** Food Bioscience  
-**Date:** 2027-01-01  
-**DOI:** `10.1016/j.fbio.2026.110853`  
+**Authors:** Jiaying Liu, Ruiqi Sun, Tao Jiang, Jia Lan, Dan Li, Junru Chen, Carl Redshaw, Zujin Zhao, Xing Feng  
+**Venue/category:** Dyes and Pigments  
+**Date:** 2027-05-01  
+**DOI:** `10.1016/j.dyepig.2026.114497`  
 **Source(s):** Crossref  
-**Keyword score:** 7  
-**Matched:** crosslink  
+**Keyword score:** 11  
+**Matched:** oled, blue oled  
 
 ---
 
-### 5. [Dual-crosslinked bio-based epoxy coating with robust interfacial adhesion and corrosion resistance](https://doi.org/10.1016/j.cej.2026.185838)
+### 3. [Boosting non-doped deep-blue OLED efficiency via synergistic TTA and hot exciton channels in a dimeric stacked chrysene emitter](https://doi.org/10.1016/j.cej.2026.185702)
 
-**Authors:** Zihan Chen, Tianxiang Yang, Min Gao, Zhiyuan Zha, Zhao Wang, Wenyu Xiang, Song Zhao  
+**Authors:** Wijitra Waengdongbung, Suangsiri Arunlimsawat, Phattananawee Nalaoh, Patteera Funchien, Teerapat Itsoponpan, Atthapon Saenubol, Taweesak Sudyoadsuk, Vinich Promarak  
 **Venue/category:** Chemical Engineering Journal  
 **Date:** 2027-01-01  
-**DOI:** `10.1016/j.cej.2026.185838`  
+**DOI:** `10.1016/j.cej.2026.185702`  
+**Source(s):** Crossref  
+**Keyword score:** 11  
+**Matched:** oled, blue oled  
+
+---
+
+### 4. [Dual-crosslinked PVA/bridged organosilica membranes for pervaporation desalination](https://doi.org/10.1016/j.seppur.2026.141495)
+
+**Authors:** Zhengdong Fei, Wenxing Zeng, Meiling Tu  
+**Venue/category:** Separation and Purification Technology  
+**Date:** 2027-04-01  
+**DOI:** `10.1016/j.seppur.2026.141495`  
 **Source(s):** Crossref  
 **Keyword score:** 7  
 **Matched:** crosslink  
 
 ---
 
-### 6. [Stretchable Ag–Cu paste screen-printed SSPP low-pass filter with LC-cancellation-enabled near-strain-invariant performance for flexible RF electronics](https://doi.org/10.1088/2058-8585/aecf9c)
+### 5. [Mechanically robust, highly stretchable, and reversibly self-adhesive thermosensitive eutectogel regulated by phase separation for self-powered flexible ionotronics](https://doi.org/10.1016/j.cej.2026.185930)
 
-**Authors:** Lingming Tong, Chenmeng Wang, Wendong Yang  
-**Venue/category:** Flexible and Printed Electronics  
-**Date:** 2026-12-29  
-**DOI:** `10.1088/2058-8585/aecf9c`  
+**Authors:** Jiali Zhang, Qingshang Peng, Xinru Liu, Jiaxin Tong, Hongzan Song  
+**Venue/category:** Chemical Engineering Journal  
+**Date:** 2027-01-01  
+**DOI:** `10.1016/j.cej.2026.185930`  
 **Source(s):** Crossref  
 **Keyword score:** 7  
 **Matched:** stretchable  
 
-**Abstract**
-
-Abstract Stretchable radio-frequency (RF) filters are essential for wearable and soft-robotic communication systems, yet their cutoff frequency and impedance matching often degrade under mechanical deformation. Here, a screen-printed stretchable spoof surface plasmon polariton (SSPP) low-pass filter is demonstrated using a Ag–Cu conductive paste on a 0.5 mm-thick PDMS substrate. The device is fabricated by a three-pass screen-printing process followed by 120 °C thermal sintering, yielding a conductive pattern of approximately 20 μ m thickness. Butterfly-shaped SSPP unit cells are designed to provide a dynamic LC-cancellation mechanism: longitudinal elongation increases the equivalent series inductance of each cell while the longitudinally oriented slots open and the wings unfold, so that the shunt capacitance decreases and the per-cell LC product, and hence the cutoff frequency, is preserved without active compensation. Apodized flaring transitions match the SSPP section to 50 Ω coplanar waveguide ports. The printed filter targets the 2.44 GHz Industrial, Scientific, and Medical band and exhibits a low-pass response with a cutoff near 2.75 GHz. Under bending radii of 15 and 5 cm and 15% uniaxial stretching, the passband return loss remains below −10 dB, and over 0%–15% uniaxial strain the cutoff frequency varies by less than 1%, which is the quantitative criterion adopted here for ‘strain-invariant’ operation. During three-dimensional balloon inflation up to 40 cm circumference, stable passband matching is maintained while a small blue shift appears, because biaxial stretching opens both gap families and thereby breaks the compensation condition. After 1000 stretching cycles, the filter retains frequency selectivity, with insertion loss increasing from 1.3 to 4.5 dB and cutoff shifting to 2.63 GHz; this fatigue-induced degradation lies outside the single-cycle strain range covered by the invariance claim. These results provide a low-cost, scalable printed route to strain-tolerant SSPP filters for flexible RF electronics.
-
 ---
 
-### 7. [Preparation of 5-HMF-Crosslinked Sulfonated Kraft Lignin as a Bio-Based Cation-Exchange Resin](https://doi.org/10.1021/acssuschemeng.6c10888.s001)
+### 6. [Flash-Induced Porous Graphene for Stretchable Wearable Heaters](https://doi.org/10.4150/jpm.2026.00339)
 
-**Date:** 2026-12-29  
-**DOI:** `10.1021/acssuschemeng.6c10888.s001`  
-**Source(s):** Crossref  
-**Keyword score:** 7  
-**Matched:** crosslink  
-
----
-
-### 8. [Formation damage characteristics of crosslinked guar fracturing fluid in deep, highly water-sensitive lithic sandstone reservoirs](https://doi.org/10.1080/10916466.2026.2781523)
-
-**Authors:** Junchao Zhang, Hualei Xu, Houshun Jiang, Jie Wang  
-**Venue/category:** Petroleum Science and Technology  
-**Date:** 2026-12-29  
-**DOI:** `10.1080/10916466.2026.2781523`  
-**Source(s):** Crossref  
-**Keyword score:** 7  
-**Matched:** crosslink  
-
----
-
-### 9. [Fabrication of flexible Schottky barrier diodes based on solution-processed TiO 2](https://doi.org/10.1088/2631-8695/aecd44)
-
-**Authors:** Samuel A Hernandez, Andrea G Martinez-Lopez, Rodolfo Garcia, Julio C Tinoco  
-**Venue/category:** Engineering Research Express  
-**Date:** 2026-12-29  
-**DOI:** `10.1088/2631-8695/aecd44`  
-**Source(s):** Crossref  
-**Keyword score:** 6  
-**Matched:** solution-processed  
-
-**Abstract**
-
-Abstract In the last years, flexible and wearable electronics have pursued the development of electron devices over flexible substrates, however, the thermal budget available for the fabrication process is limited due to the nature of the required substrates. Hence, solution-processing techniques based on nanostructured semiconductors have appeared as an alternative for fabrication of flexible devices. Thus, fabrication of Schottky-Barrier-Diodes based on anatase phase TiO 2 nanoparticles is presented. Structural characterization of synthesized semiconductor demonstrated the presence of anatase phase. Furthermore, electrical characterization and different extraction methodologies have been performed. The use of extraction method, which considers the presence of a bias dependent series resistance, gives an ideality factor of 1.4, a zero-bias resistance of 4.7 kΩ and a semiconductor barrier height of 0.65 eV.
-
----
-
-### 10. [Smart Cancer Care at the Interface of Liquid Biopsy and Wearable Bioelectronics](https://doi.org/10.4018/979-8-2600-3335-7.ch009)
-
-**Authors:** Gayatri Rajesh Katole  
-**Venue/category:** Advances in Computational Intelligence and Robotics  
-**Date:** 2027-03-07  
-**DOI:** `10.4018/979-8-2600-3335-7.ch009`  
-**Source(s):** Crossref  
-**Keyword score:** 5  
-**Matched:** stretchable  
-
-**Abstract**
-
-Two technology trends are shaping cancer care: the surge in “liquid biopsy” technology that provides a minimally invasive readout from the tumour biology, and the development of more mature, “wearable bioelectronics” that continuously monitor physiological parameters. Liquid biopsy relies on the detection of circulating tumour DNA, circulating tumour cells and other tumour-derived analytes in blood or body fluids which can be used for molecular characterisation, for detection of residual-disease and for selection of treatment and for monitoring of treatment resistance without repeated tumour sampling. Meanwhile, flexible, stretchable, and AI-powered wearable systems are able to monitor HR and HRV, activity, sleep, temperature, and other metrics over a patient's daily life to provide longitudinal data of the patient's functional status and tolerability to treatments in between visits to the clinic.
-
----
-
-### 11. [Delayed Airway Obstruction Requiring Intubation 5 Days After Injection Laryngoplasty: A Case Report](https://doi.org/10.22469/jkslp.2026.37.3.194)
-
-**Authors:** Jiwon Seo, Eun Bin Lee, Ju Hyun Yun, Jungirl Seok  
-**Venue/category:** Journal of The Korean Society of Laryngology, Phoniatrics and Logopedics  
+**Authors:** Chae Hyeon Yun, Chan Hyeok Kim, Chan Woo Park, Dae Yeong Choi, Ho Min Lee, Jung Hwan Park  
+**Venue/category:** Journal of Powder Materials  
 **Date:** 2026-12-31  
-**DOI:** `10.22469/jkslp.2026.37.3.194`  
+**DOI:** `10.4150/jpm.2026.00339`  
 **Source(s):** Crossref  
-**Keyword score:** 5  
-**Matched:** cross-link  
+**Keyword score:** 7  
+**Matched:** stretchable  
 
 **Abstract**
 
-Injection laryngoplasty (IL) with hyaluronic acid (HA) is generally safe, but rare postinjection complications can compromise the airway, typically within 72 hours of injection. We report a 70-year-old woman with left vocal fold paralysis after thyroid lobectomy who underwent office-based IL with 0.6 mL of cross-linked HA and was discharged the same day. She reported no symptoms until the fifth day after injection, when progressive dyspnea developed. CT showed a 2.4-cm low-attenuation lesion in the left paraglottic space, and orotracheal intubation was required. She was treated with intravenous dexamethasone and ceftriaxone, was extubated 2 days later, and had no recurrence after steroid tapering. This case demonstrates that severe airway obstruction requiring intubation can occur as late as 5 days after IL with HA, even after an uneventful immediate postprocedural course. Because prolonged observation is impractical, patients should be counseled before the procedure about delayed airway symptoms and the need for prompt emergency care.
+Using two xenon flash irradiations, we developed highly porous graphene with excellent electrical conductivity for stretchable heaters. Flash energy density and the number of irradiations were systematically optimized to obtain the target pore architecture and electrical properties for wearable heaters. The first irradiation formed a porous carbon framework through photothermal decomposition and carbonization of polyimide. The second irradiation further promoted graphitization, reducing the Raman D-to-G peak intensity ratio (ID/IG) by approximately 72%. At the same time, the expansion and formation of pores increased the surface pore area fraction 5.5-fold. Liquid polydimethylsiloxane (PDMS) was applied to the resulting flash-induced porous graphene (FPG), where it infiltrated open pores in the interconnected carbon network. Upon curing, PDMS and FPG became mechanically interlocked, enabling transfer of the porous graphene layer to the PDMS substrate without an additional adhesive layer. The FPG-based stretchable heater reached 165 °C at 8 V because its high electrical conductivity facilitated efficient Joule heating. The heater maintained stable heating performance under 20% tensile strain and retained 88% of its initial temperature after 140 cycles of stretching at 10% strain.
 
 ---
 
-### 12. [Geopolymer and Alkali-Activated Aluminosilicate Composites from Industrial Slag and Pozzolanic Wastes for Heavy-Metal Stabilization and Low-Carbon Construction: A PRISMA-2020 Systematic Review of Polycondensation Kinetics, Leaching Diagnostics, and Commodity Standardization](https://doi.org/10.21203/rs.3.rs-12243320/v1)
+### 7. [Bioinspired Superhydrophobic, Stretchable and Conductive 3D Fabric Triboelectric Materials for Self-Powered Elderly Fall Detection](https://doi.org/10.1021/acsapm.6c04375)
 
-**Authors:** Jasurbek Jalolov, Diloromxon R. Jalolova, Xurshid M. Polvonov  
-**Date:** 2026-12-29  
-**DOI:** `10.21203/rs.3.rs-12243320/v1`  
+**Authors:** Jingyuan Zhang, Qiang Wang, Weimin Guo, Lixin Sun, Xiaoyu Zhao, Xiangrui Meng, Kuo Zhang, Jiang Chang, Lijian Sun, Yin Tang, Qiu Fu  
+**Venue/category:** ACS Applied Polymer Materials  
+**Date:** 2026-12-30  
+**DOI:** `10.1021/acsapm.6c04375`  
+**Source(s):** Crossref  
+**Keyword score:** 7  
+**Matched:** stretchable  
+
+**Abstract**
+
+Abstract Textile-based triboelectric nanogenerators (t-TENGs) exhibit excellent output performance, flexibility, and wearability, demonstrating great potential for real-time dynamic monitoring. However, conventional t-TENGs suffer from a rapid decline in output performance under high humidity conditions, which significantly restricts their applications. Herein, a three-dimensional fabric (3DF)-based triboelectric material featuring superhydrophobic and conductive functionalities was fabricated via vapor-phase polymerization of polypyrrole (PPy) in combination with a molecularly assembled robust superhydrophobic shell (MARS). The triboelectric material (MARS-PPy/3DF) acts simultaneously as both the friction layer and the electrode, facilitating the construction of MARS-PPy/3DF-based TENGs (MF-TENGs). The MF-TENG yields an open-circuit voltage of 67 V and a transferred charge of 23 nC, while maintaining stable electrical performance over 10,000 cycles. The superhydrophobic surface of MARS-PPy/3DF can effectively resist humidity interference, enabling the MF-TENG to maintain stable performance in humid environments. The MF-TENG holds promise as a sensing device for human motion monitoring and fall detection in the elderly. Encouragingly, the variation in the microstructure of PPy during tensile deformation leads to a reduction in fabric resistance, which enables real-time strain monitoring. The MF-TENG not only offers a feasible strategy for constructing wearable devices with high electrical output in high-humidity environments but also shows promising applications in self-powered gait and elderly fall detection.
+
+---
+
+### 8. [Zn–Al Layered Double Hydroxide and Graphene-loaded Flexible Polyurethane foam Composites for Methylene Blue Removal under Ultraviolet and Solar Irradiation](https://doi.org/10.26434/chemrxiv.15015229/v1)
+
+**Authors:** Rajat Chaudhary, Himanshu Yadav  
+**Date:** 2026-12-30  
+**DOI:** `10.26434/chemrxiv.15015229/v1`  
 **Source(s):** Crossref  
 **Keyword score:** 5  
 **Matched:** crosslink  
 
 **Abstract**
 
-Abstract Ordinary Portland cement (OPC) production emits 820-900 kg CO2/t at 1,450 C and yields Ca(OH)2-rich matrices vulnerable to acid attack and heavy-metal leaching. Synthesizing 115 verified 2020-2026 studies under PRISMA-2020, this systematic review unifies polycondensation thermodynamics, ATR-FTIR/29Si MAS-NMR diagnostics, TCLP leaching kinetics, and commodity quality standardization for alkali-activated aluminosilicate geopolymers. Tuning reactive Si/Al (1.6-2.2) and Na/Al (0.85-1.15) ratios drives exothermic gel formation (E_a = 32-48 kJ/mol) into crosslinked Q4(2Al)/Q4(3Al) networks (FTIR shift 1,085 -> 995 cm^-1), delivering 45-85 MPa 28-day strength, 92% 12-month pH 2 acid retention, and 98.4-99.6% TCLP Pb2+/Cd2+/Cr(VI) immobilization ( =40 MPa, EPA 1311, and HS 3824.50/6810.99 COA gates enable scalable industrial deployment.
+Immobilising particulate catalysts and sorbents inside open-cell flexible polyurethane foam (PUF) offers a buoyant, easily recoverable platform for textile dye remediation without downstream filtration. Here we report the synthesis, structural characterisation and comparative methylene blue (MB; 40 mg L −1 , 40 mL) removal performance of flexible PUF nanocomposites loaded with co-precipitated Zn–Al layered double hydroxide (LDH, 2:1 molar ratio), graphene (G, 25 μm) and binary LDH/G mixtures at 0.1 g and 0.2 g filler loadings under ultraviolet (UV, 7 h) and direct natural solar (4 h) irradiation. Filler incorporation progressively increased foam bulk density from 0.0529 g cm −3 (neat PUF) to 0.0617 g cm −3 (PUF/LDH 0.2 g), reduced solvent-extractable sol fraction in N,N-dimethylformamide from 23.26% to 13.14% (indicating higher effective network crosslinking) and refined the open-cell mean cell diameter (MCD) measured by scanning electron microscopy from 182.74 μm to 101.34 μm (PUF/LDH/G 0.2 g), yielding a strong inverse density–cell-size correlation (r = −0.898, p = 0.006). Fourier-transform infrared spectroscopy confirmed preservation of the urethane backbone (2970, 2866, 1709, 1535, 1231 and 1088 cm−1), while aqueous UV–visible Tauc analysis yielded wide direct optical band gaps of 4.73 eV (Zn–Al LDH), 5.49 eV (graphene dispersion) and 4.35 eV (LDH/G). Under both illumination regimes, binary PUF/LDH (0.2 g) achieved the highest apparent MB decolourisation (664 nm): 90.89% after 7 h under UV (residual 3.64 mg L −1 ) and 94.69% after 4 h under direct sunlight (residual 2.12 mg L −1 ), outperforming neat PUF (62.29% UV; 55.63% solar), PUF/G (0.2 g: 80.03% UV; 93.93% solar) and ternary PUF/LDH/G (0.2 g: 78.98% UV; 90.08% solar). Across all seven formulations, apparent MB removal correlated most strongly with reduced sol fraction (r = −0.972, p = 0.0002 under solar; r = −0.958, p = 0.0007 under UV), pointing to filler dispersion and matrix anchoring as decisive performance controls. Because the measured filler band gaps lie in the deep-UV region (
 
 ---
